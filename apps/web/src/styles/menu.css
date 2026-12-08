@@ -1,0 +1,144 @@
+.app-shell {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-bars {
+  position: relative;
+  display: block;
+  width: 1.45em;
+  height: 1.45em;
+}
+
+.menu-bar {
+  position: absolute;
+  left: 16.7%;
+  width: 66.6%;
+  height: 0.125em;
+  margin-top: -0.0625em;
+  border-radius: 0.0625em;
+  background: currentColor;
+  transition:
+    top 0.2s ease,
+    transform 0.2s ease,
+    opacity 0.12s ease;
+}
+
+.menu-bar-top {
+  top: 29.2%;
+}
+
+.menu-bar-middle {
+  top: 50%;
+}
+
+.menu-bar-bottom {
+  top: 70.8%;
+}
+
+.menu-control-open .menu-bar {
+  top: 50%;
+}
+
+.menu-control-open .menu-bar-top {
+  transform: rotate(45deg) scaleX(1.12);
+}
+
+.menu-control-open .menu-bar-middle {
+  opacity: 0;
+  transform: scaleX(0.2);
+}
+
+.menu-control-open .menu-bar-bottom {
+  transform: rotate(-45deg) scaleX(1.12);
+}
+
+.app-menu {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-bottom: var(--inset-bottom);
+  scroll-padding-bottom: var(--inset-bottom);
+  background: var(--bg);
+  color: var(--ink);
+  animation: app-menu-in 0.16s ease-out;
+}
+
+@keyframes app-menu-in {
+  from {
+    opacity: 0;
+    transform: translateY(-0.5em);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.app-menu-entries {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25em;
+  margin: 0;
+  padding: 0.75em 0.625em;
+  list-style: none;
+}
+
+.app-menu-entry {
+  width: 100%;
+  min-height: max(48px, 3.2em);
+  display: flex;
+  align-items: center;
+  gap: 0.875em;
+  padding: 0.5em 0.875em;
+  border: 0;
+  border-radius: 0.75em;
+  background: none;
+  color: inherit;
+  font: 600 1.1875em/1.25 var(--font);
+  text-align: left;
+  cursor: pointer;
+}
+
+.app-menu-entry svg {
+  flex: none;
+  width: 1.5em;
+  height: 1.5em;
+}
+
+.app-menu-entry-current {
+  background: var(--btn);
+  color: var(--onbtn);
+  font-weight: 800;
+}
+
+.app-menu-entry:focus-visible {
+  outline: 0.19em solid var(--focus);
+  outline-offset: -0.19em;
+}
+
+.app-menu-entry-current:focus-visible {
+  outline-offset: 0.12em;
+}
+
+.app-menu-entry-label {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-bar {
+    transition: none;
+  }
+
+  .app-menu {
+    animation: none;
+  }
+}

@@ -1,0 +1,10 @@
+pnpm-lock.yaml
+*.md
+.specify/
+.claude/
+docs/
+specs/
+packages/ojp/test/fixtures/
+apps/web/e2e/fixtures/
+apps/server/test/fixtures/
+apps/web/src/about/credits/licence-inventory.json

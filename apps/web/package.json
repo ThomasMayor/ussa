@@ -1,0 +1,37 @@
+{
+  "name": "@nearby-departures/web",
+  "version": "0.7.1",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && tsx scripts/build-licence-inventory.ts && tsx scripts/check-bundle-size.ts",
+    "licence-inventory": "vite build && tsx scripts/build-licence-inventory.ts --write && pnpm run build",
+    "typecheck": "tsc -p tsconfig.json && tsc -p tsconfig.node.json",
+    "build-api-fixtures": "tsx e2e/build-api-fixtures.ts",
+    "build-map-fixtures": "tsx e2e/build-map-fixtures.ts",
+    "record-map-tiles": "tsx scripts/record-map-tiles.ts",
+    "build-icons": "tsx scripts/build-icons.ts",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "@nearby-departures/core": "workspace:*",
+    "@tanstack/react-query": "5.108.0",
+    "maplibre-gl": "6.20.0",
+    "preact": "10.29.8",
+    "qr": "0.7.2",
+    "workbox-window": "7.4.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "4.14.0",
+    "@maplibre/maplibre-gl-style-spec": "26.11.0",
+    "@nearby-departures/ojp": "workspace:*",
+    "@playwright/test": "1.65.1",
+    "@testing-library/preact": "3.2.6",
+    "jsdom": "31.0.1",
+    "vite": "8.3.8",
+    "vite-plugin-pwa": "2.0.0"
+  }
+}

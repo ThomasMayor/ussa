@@ -1,0 +1,492 @@
+{
+  "generatedAt": "2026-11-19T06:29:41.832Z",
+  "stops": [
+    {
+      "id": "ch:1:sloid:1008",
+      "name": "Genève",
+      "latitude": 46.21021289876,
+      "longitude": 6.14245159514,
+      "modes": [
+        "Train"
+      ]
+    }
+  ],
+  "departures": [
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "3",
+      "lineId": "ojp:91001:D",
+      "directionId": "R",
+      "lineCode": "IC1",
+      "mode": "Train",
+      "destination": "Genève-Aéroport",
+      "destinationId": "ch:1:sloid:1026",
+      "timetabledAt": "2026-11-19T06:28:00Z",
+      "estimatedAt": "2026-11-19T06:29:00Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:702-001",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "1",
+      "lineId": "ojp:910L3:B",
+      "directionId": "H",
+      "lineCode": "L3",
+      "mode": "Train",
+      "destination": "Coppet",
+      "destinationId": "ch:1:sloid:1023",
+      "timetabledAt": "2026-11-19T06:30:00Z",
+      "estimatedAt": "2026-11-19T06:32:48Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:23477-001",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "2",
+      "lineId": "ojp:910L1:B",
+      "directionId": "R",
+      "lineCode": "L1",
+      "mode": "Train",
+      "destination": "Evian-les-Bains",
+      "destinationId": "destination:Evian-les-Bains",
+      "timetabledAt": "2026-11-19T06:31:00Z",
+      "estimatedAt": "2026-11-19T06:31:42Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:23312-001",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "4",
+      "lineId": "ojp:91001:D",
+      "directionId": "H",
+      "lineCode": "IC1",
+      "mode": "Train",
+      "destination": "St. Gallen",
+      "destinationId": "ch:1:sloid:6302",
+      "timetabledAt": "2026-11-19T06:35:00Z",
+      "estimatedAt": "2026-11-19T06:35:30Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:711-001",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "3",
+      "lineId": "ojp:91033:C",
+      "directionId": "R",
+      "lineCode": "RE33",
+      "mode": "Train",
+      "destination": "Martigny",
+      "destinationId": "ch:1:sloid:1500",
+      "timetabledAt": "2026-11-19T06:38:00Z",
+      "estimatedAt": "2026-11-19T06:38:12Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:18461-001",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "2",
+      "lineId": "ojp:91095:_x0020_",
+      "directionId": "R",
+      "lineCode": "IR95",
+      "mode": "Train",
+      "destination": "Genève-Aéroport",
+      "destinationId": "ch:1:sloid:1026",
+      "timetabledAt": "2026-11-19T06:38:00Z",
+      "estimatedAt": "2026-11-19T06:38:30Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:1704-001",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "1",
+      "lineId": "ojp:910L4:A",
+      "directionId": "R",
+      "lineCode": "L4",
+      "mode": "Train",
+      "destination": "Coppet",
+      "destinationId": "ch:1:sloid:1023",
+      "timetabledAt": "2026-11-19T06:45:00Z",
+      "estimatedAt": "2026-11-19T06:45:12Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:23223-001",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "2",
+      "lineId": "ojp:910L2:B",
+      "directionId": "H",
+      "lineCode": "L2",
+      "mode": "Train",
+      "destination": "Annecy",
+      "destinationId": "destination:Annecy",
+      "timetabledAt": "2026-11-19T06:46:00Z",
+      "estimatedAt": "2026-11-19T06:46:42Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:23414-001",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "5",
+      "lineId": "ojp:910L5:A",
+      "directionId": "R",
+      "lineCode": "L5",
+      "mode": "Train",
+      "destination": "La Plaine",
+      "destinationId": "ch:1:sloid:1001",
+      "timetabledAt": "2026-11-19T06:48:00Z",
+      "estimatedAt": "2026-11-19T06:48:12Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:23024-002",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "3",
+      "lineId": "ojp:91057:A",
+      "directionId": "H",
+      "lineCode": "IR57",
+      "mode": "Train",
+      "destination": "Genève-Aéroport",
+      "destinationId": "ch:1:sloid:1026",
+      "timetabledAt": "2026-11-19T06:48:00Z",
+      "estimatedAt": "2026-11-19T06:49:06Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:1654-002",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "2",
+      "lineId": "ojp:91033:C",
+      "directionId": "H",
+      "lineCode": "RE33",
+      "mode": "Train",
+      "destination": "Annemasse",
+      "destinationId": "destination:Annemasse",
+      "timetabledAt": "2026-11-19T06:53:00Z",
+      "estimatedAt": "2026-11-19T06:53:12Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:18408-001",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "4",
+      "lineId": "ojp:91015:B",
+      "directionId": "H",
+      "lineCode": "IR15",
+      "mode": "Train",
+      "destination": "Luzern",
+      "destinationId": "ch:1:sloid:5000",
+      "timetabledAt": "2026-11-19T06:54:00Z",
+      "estimatedAt": "2026-11-19T06:54:30Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:2513-002",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "3",
+      "lineId": "ojp:91090:_x0020_",
+      "directionId": "R",
+      "lineCode": "IR90",
+      "mode": "Train",
+      "destination": "Genève-Aéroport",
+      "destinationId": "ch:1:sloid:1026",
+      "timetabledAt": "2026-11-19T06:58:00Z",
+      "estimatedAt": "2026-11-19T06:58:48Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:1806-001",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "1",
+      "lineId": "ojp:910L1:B",
+      "directionId": "H",
+      "lineCode": "L1",
+      "mode": "Train",
+      "destination": "Coppet",
+      "destinationId": "ch:1:sloid:1023",
+      "timetabledAt": "2026-11-19T07:00:00Z",
+      "estimatedAt": "2026-11-19T07:01:12Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:23377-001",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "2",
+      "lineId": "ojp:910L4:A",
+      "directionId": "H",
+      "lineCode": "L4",
+      "mode": "Train",
+      "destination": "Annemasse",
+      "destinationId": "destination:Annemasse",
+      "timetabledAt": "2026-11-19T07:01:00Z",
+      "estimatedAt": "2026-11-19T07:01:42Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:23126-001",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "4",
+      "lineId": "ojp:91090:_x0020_",
+      "directionId": "H",
+      "lineCode": "IR90",
+      "mode": "Train",
+      "destination": "Brig",
+      "destinationId": "ch:1:sloid:1609",
+      "timetabledAt": "2026-11-19T07:05:00Z",
+      "estimatedAt": "2026-11-19T07:05:30Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:1811-001",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "2",
+      "lineId": "ojp:91033:C",
+      "directionId": "R",
+      "lineCode": "RE33",
+      "mode": "Train",
+      "destination": "St-Maurice",
+      "destinationId": "ch:1:sloid:1403",
+      "timetabledAt": "2026-11-19T07:08:00Z",
+      "estimatedAt": "2026-11-19T07:08:12Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:18409-001",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "3",
+      "lineId": "ojp:91015:B",
+      "directionId": "R",
+      "lineCode": "IR15",
+      "mode": "Train",
+      "destination": "Genève-Aéroport",
+      "destinationId": "ch:1:sloid:1026",
+      "timetabledAt": "2026-11-19T07:10:00Z",
+      "estimatedAt": "2026-11-19T07:10:30Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:2506-004",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "1",
+      "lineId": "ojp:910L2:B",
+      "directionId": "R",
+      "lineCode": "L2",
+      "mode": "Train",
+      "destination": "Coppet",
+      "destinationId": "ch:1:sloid:1023",
+      "timetabledAt": "2026-11-19T07:15:00Z",
+      "estimatedAt": "2026-11-19T07:15:12Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:23413-001",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "2",
+      "lineId": "ojp:910L4:A",
+      "directionId": "H",
+      "lineCode": "L4",
+      "mode": "Train",
+      "destination": "Annemasse",
+      "destinationId": "destination:Annemasse",
+      "timetabledAt": "2026-11-19T07:16:00Z",
+      "estimatedAt": "2026-11-19T07:16:42Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:23226-001",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "10",
+      "lineId": "ojp:910L5:A",
+      "directionId": "R",
+      "lineCode": "L5",
+      "mode": "Train",
+      "destination": "La Plaine",
+      "destinationId": "ch:1:sloid:1001",
+      "timetabledAt": "2026-11-19T07:19:00Z",
+      "estimatedAt": "2026-11-19T07:19:12Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:23026-002",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "7",
+      "lineId": "ojp:9100A:Y",
+      "directionId": "H",
+      "lineCode": "TGV",
+      "mode": "Train",
+      "destination": "Paris Gare de Lyon",
+      "destinationId": "destination:Paris Gare de Lyon",
+      "timetabledAt": "2026-11-19T07:21:00Z",
+      "estimatedAt": "2026-11-19T07:22:30Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:9764-002",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "2",
+      "lineId": "ojp:91033:C",
+      "directionId": "H",
+      "lineCode": "RE33",
+      "mode": "Train",
+      "destination": "Annemasse",
+      "destinationId": "destination:Annemasse",
+      "timetabledAt": "2026-11-19T07:23:00Z",
+      "estimatedAt": "2026-11-19T07:23:12Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:18454-001",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "4",
+      "lineId": "ojp:91095:_x0020_",
+      "directionId": "H",
+      "lineCode": "IR95",
+      "mode": "Train",
+      "destination": "Brig",
+      "destinationId": "ch:1:sloid:1609",
+      "timetabledAt": "2026-11-19T07:24:00Z",
+      "estimatedAt": "2026-11-19T07:24:42Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:1713-001",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    },
+    {
+      "stopId": "ch:1:sloid:1008",
+      "platform": "3",
+      "lineId": "ojp:91001:D",
+      "directionId": "R",
+      "lineCode": "IC1",
+      "mode": "Train",
+      "destination": "Genève-Aéroport",
+      "destinationId": "ch:1:sloid:1026",
+      "timetabledAt": "2026-11-19T07:28:00Z",
+      "estimatedAt": "2026-11-19T07:29:18Z",
+      "cancelled": false,
+      "extraTrip": false,
+      "tripId": "2026-11-19|ch:1:sjyid:100001:704-001",
+      "situationIds": [
+        "ski-ems-out-sx_prod|ch:1:sstid:100001:5b3e4cfd-a3f6-4531-96be-4da5c042dd57-2"
+      ],
+      "operatorId": "ojp:11"
+    }
+  ],
+  "hiddenModes": []
+}

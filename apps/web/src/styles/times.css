@@ -1,0 +1,300 @@
+.way-out-times {
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: flex-start;
+  gap: 0.25em 0.375em;
+}
+
+.time-group {
+  flex: none;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.375em;
+}
+
+.departure-token,
+.departed-mark {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  min-width: 1.625em;
+}
+
+.departure-token-time {
+  align-self: stretch;
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-end;
+  height: 1.9375em;
+  white-space: nowrap;
+}
+
+.departure-token-time::before {
+  content: '0';
+  width: 0;
+  overflow: hidden;
+  visibility: hidden;
+  font-size: 1.625em;
+  line-height: 1.19;
+}
+
+.departure-token time {
+  font-size: 1.125em;
+  line-height: 1;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.departure-token-now time {
+  font-size: 0.75em;
+  font-weight: 700;
+}
+
+.departure-token-clock {
+  min-width: 2.375em;
+}
+
+.departure-token-clock time {
+  font-size: 0.9375em;
+}
+
+.minute-sign {
+  font-family: system-ui, sans-serif;
+  font-size: 0.711em;
+  font-weight: 600;
+  color: var(--ink2);
+}
+
+.departure-token-too-late time,
+.departure-token-cancelled time {
+  font-size: 1em;
+  color: var(--ink2);
+}
+
+.departure-token-too-late .minute-sign,
+.departure-token-cancelled .minute-sign {
+  font-size: 0.75em;
+  color: inherit;
+}
+
+.departure-token-too-late.departure-token-now time,
+.departure-token-cancelled.departure-token-now time {
+  font-size: 0.656em;
+}
+
+.departure-token-too-late.departure-token-clock,
+.departure-token-cancelled.departure-token-clock {
+  min-width: 2.125em;
+}
+
+.departure-token-too-late.departure-token-clock time,
+.departure-token-cancelled.departure-token-clock time {
+  font-size: 0.8em;
+}
+
+.departure-token-cancelled {
+  min-width: 1.75em;
+}
+
+.departure-token-cancelled time {
+  color: var(--warn);
+  text-decoration: line-through;
+  text-decoration-thickness: 0.12em;
+}
+
+.departure-token-next {
+  min-width: 2.875em;
+}
+
+.departure-token-next.departure-token-clock {
+  min-width: 3.75em;
+}
+
+.departure-token-next .departure-token-time {
+  justify-content: stretch;
+}
+
+.departure-token-next time {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+  padding: 0 0.185em;
+  border-radius: 0.308em;
+  background: var(--hero);
+  color: var(--onhero);
+  font-size: 1.625em;
+  line-height: 1.115;
+  font-weight: 700;
+}
+
+.departure-token-next .minute-sign {
+  font-size: 0.652em;
+  color: inherit;
+}
+
+.departure-token-next.departure-token-now time {
+  padding: 0 0.267em;
+  border-radius: 0.444em;
+  font-size: 1.125em;
+  line-height: 1.61;
+}
+
+.departure-token-next.departure-token-clock time {
+  padding: 0 0.24em;
+  border-radius: 0.4em;
+  font-size: 1.25em;
+  line-height: 1.45;
+}
+
+.departure-token-timetabled:not(.departure-token-cancelled) time {
+  font-weight: 500;
+  color: var(--grey);
+}
+
+.departure-token-timetabled:not(.departure-token-cancelled) .minute-sign {
+  color: var(--grey);
+}
+
+.departure-token-next.departure-token-timetabled time {
+  background: none;
+  box-shadow: inset 0 0 0 0.055em var(--grey);
+}
+
+.departure-token-next.departure-token-now.departure-token-timetabled time {
+  box-shadow: inset 0 0 0 0.08em var(--grey);
+}
+
+.departure-token-next.departure-token-clock.departure-token-timetabled time {
+  box-shadow: inset 0 0 0 0.072em var(--grey);
+}
+
+.departure-token-sub {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.19em;
+  height: 1.2386em;
+  font-size: 0.656em;
+  line-height: 1.24;
+  font-weight: 700;
+  color: var(--ink2);
+  white-space: nowrap;
+}
+
+.destination-arrow {
+  flex: none;
+  width: 1em;
+  height: 1em;
+  stroke-width: 2.5;
+}
+
+.departure-token-next .departure-token-sub {
+  padding-right: 0.47em;
+}
+
+.departure-token-timetabled .departure-token-sub {
+  color: var(--grey);
+}
+
+.live-mark {
+  flex: none;
+  width: 0.857em;
+  height: 0.857em;
+  color: var(--live);
+}
+
+.departure-token-deviation-late {
+  color: var(--warn);
+}
+
+.departure-token-deviation-early {
+  color: var(--live);
+}
+
+.departure-token-time .departure-token-deviation {
+  margin-left: 0.25em;
+  font-size: 0.656em;
+  line-height: 1;
+  font-weight: 700;
+  color: var(--ink2);
+}
+
+.departure-token-cancelled-note {
+  color: var(--warn);
+}
+
+.platform-tag {
+  padding: 0 0.3em;
+  border: 0.14em solid var(--ink2);
+  border-radius: 0.35em;
+  font-size: 0.915em;
+  line-height: 1.2;
+  color: var(--ink2);
+}
+
+.departed-mark {
+  min-width: 1.75em;
+}
+
+.departed-mark .departure-token-time > * {
+  font-size: 0.656em;
+  line-height: 1;
+  font-weight: 600;
+  color: var(--ink2);
+}
+
+.departed-mark .departure-token-sub {
+  font-weight: 600;
+}
+
+.departed-mark-cancelled .departure-token-time > * {
+  font-size: 0.8em;
+  color: var(--warn);
+  text-decoration-thickness: 0.12em;
+}
+
+.departed-mark-cancelled .departure-token-sub {
+  color: var(--warn);
+  font-weight: 700;
+}
+
+.walk-gate {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-width: 1.875em;
+  color: var(--ongate);
+}
+
+.walk-gate-chip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 1.8125em;
+  margin-top: 0.06em;
+  border-radius: 0.5em;
+  background: var(--gate);
+}
+
+.walk-icon {
+  flex: none;
+  width: 1em;
+  height: 1em;
+}
+
+.walk-gate-time {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 1.2386em;
+  margin-top: 0.099em;
+  font-size: 0.656em;
+  line-height: 1.24;
+  font-weight: 700;
+  white-space: nowrap;
+}

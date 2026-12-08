@@ -1,0 +1,247 @@
+[
+  {
+    "id": "8774359",
+    "name": "Molinges",
+    "latitude": 46.35714597,
+    "longitude": 5.76829803,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774363",
+    "name": "Saint-Claude",
+    "latitude": 46.38904714,
+    "longitude": 5.8596028,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774407",
+    "name": "Saint-Gervais-les-Bains",
+    "latitude": 45.90641612,
+    "longitude": 6.70055167,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774500",
+    "name": "Bellegarde-sur-Valserine",
+    "latitude": 46.1109195,
+    "longitude": 5.82596089,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774514",
+    "name": "Farges, Arrêt TER",
+    "latitude": 46.16983939,
+    "longitude": 5.90627926,
+    "modes": ["Bus"]
+  },
+  {
+    "id": "8774516",
+    "name": "Péron, Dima",
+    "latitude": 46.18765979,
+    "longitude": 5.92975224,
+    "modes": ["Bus"]
+  },
+  {
+    "id": "8774517",
+    "name": "St-Jean-de-Gonville",
+    "latitude": 46.21346268,
+    "longitude": 5.9510513,
+    "modes": ["Bus"]
+  },
+  {
+    "id": "8774538",
+    "name": "Pougny-Chancy",
+    "latitude": 46.14473799,
+    "longitude": 5.96118429,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774541",
+    "name": "Valleiry",
+    "latitude": 46.10932519,
+    "longitude": 5.96722097,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774543",
+    "name": "Saint-Julien-en-Genevois",
+    "latitude": 46.14193095,
+    "longitude": 6.08559198,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774549",
+    "name": "Annemasse",
+    "latitude": 46.19934409,
+    "longitude": 6.23640115,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774558",
+    "name": "Machilly",
+    "latitude": 46.25142373,
+    "longitude": 6.32806524,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774559",
+    "name": "Bons-en-Chablais",
+    "latitude": 46.27039131,
+    "longitude": 6.36548007,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774562",
+    "name": "Perrignier",
+    "latitude": 46.30345396,
+    "longitude": 6.42497549,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774564",
+    "name": "Thonon-les-Bains",
+    "latitude": 46.36895536,
+    "longitude": 6.4819736,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774567",
+    "name": "Evian-les-Bains",
+    "latitude": 46.39777069,
+    "longitude": 6.57776095,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774571",
+    "name": "Chatillon-de-Michaille",
+    "latitude": 46.14456995,
+    "longitude": 5.79910127,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774582",
+    "name": "Seyssel-Corbonod",
+    "latitude": 45.96303169,
+    "longitude": 5.8313418,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774600",
+    "name": "Annecy",
+    "latitude": 45.90212168,
+    "longitude": 6.12163239,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774614",
+    "name": "Rumilly",
+    "latitude": 45.86298756,
+    "longitude": 5.94817669,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774620",
+    "name": "Pringy (Haute-Savoie)",
+    "latitude": 45.93958529,
+    "longitude": 6.12336613,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774624",
+    "name": "Groisy-Thorens-la-Caille",
+    "latitude": 46.01110511,
+    "longitude": 6.17550435,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774630",
+    "name": "La Roche-sur-Foron",
+    "latitude": 46.06736445,
+    "longitude": 6.30375683,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774631",
+    "name": "St-Pierre-en-Faucigny",
+    "latitude": 46.05931132,
+    "longitude": 6.37571188,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774633",
+    "name": "Bonneville",
+    "latitude": 46.07774079,
+    "longitude": 6.41648641,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774634",
+    "name": "Marignier",
+    "latitude": 46.08872574,
+    "longitude": 6.50778219,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774637",
+    "name": "Cluses (Haute-Savoie)",
+    "latitude": 46.06129978,
+    "longitude": 6.58298915,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774641",
+    "name": "Magland",
+    "latitude": 46.01691328,
+    "longitude": 6.62153586,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774643",
+    "name": "Sallanches-Combloux-Megève",
+    "latitude": 45.93564327,
+    "longitude": 6.63648382,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774647",
+    "name": "St-Gervais-les-Bains-Le Fayet",
+    "latitude": 45.90642237,
+    "longitude": 6.70107269,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774651",
+    "name": "Reignier",
+    "latitude": 46.12543436,
+    "longitude": 6.26758167,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774670",
+    "name": "Chedde",
+    "latitude": 45.92627751,
+    "longitude": 6.72006308,
+    "modes": ["Train"]
+  },
+  {
+    "id": "8774946",
+    "name": "Grésin",
+    "latitude": 46.09314901,
+    "longitude": 5.86388776,
+    "modes": ["Bus"]
+  },
+  {
+    "id": "8774947",
+    "name": "Logras",
+    "latitude": 46.18059452,
+    "longitude": 5.91823584,
+    "modes": ["Bus"]
+  },
+  {
+    "id": "8774949",
+    "name": "Sauverny",
+    "latitude": 46.31431944,
+    "longitude": 6.10778036,
+    "modes": ["Train"]
+  }
+]

@@ -1,0 +1,152 @@
+:root {
+  --mapstop: light-dark(#10306b, #1d3f8f);
+  --onmapstop: light-dark(#fbf6ec, #f6f1e7);
+}
+
+.map-square {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  width: 1.375em;
+  height: 1.375em;
+  border-radius: 0.3em;
+  background: var(--mapstop);
+  color: var(--onmapstop);
+  box-shadow: 0 0 0 0.09em var(--onmapstop);
+}
+
+.map-square-letter {
+  font-size: 0.8125em;
+  line-height: 1;
+  font-weight: 800;
+}
+
+.map-stop-icon {
+  width: 0.95em;
+  height: 0.95em;
+}
+
+.map-stop-plain {
+  width: 0.45em;
+  height: 0.45em;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.map-square-stacked {
+  box-shadow:
+    0 0 0 0.09em var(--onmapstop),
+    0.25em -0.25em 0 -0.02em var(--mapstop),
+    0.25em -0.25em 0 0.07em var(--onmapstop);
+}
+
+.map-marker-pressed {
+  background: var(--band);
+}
+
+.map-rider {
+  position: relative;
+  display: block;
+  width: 0;
+  height: 0;
+}
+
+.map-rider-dot {
+  position: absolute;
+  left: -0.75em;
+  top: -0.75em;
+  width: 1.5em;
+  height: 1.5em;
+}
+
+.map-rider-disc {
+  fill: var(--me);
+  stroke: var(--onme);
+  stroke-width: 3;
+}
+
+.map-rider-centre {
+  fill: var(--onme);
+}
+
+.map-last-known-ring {
+  fill: var(--bg);
+  stroke: var(--meline);
+  stroke-width: 2.5;
+  stroke-dasharray: 4.6 3.45;
+}
+
+.map-rider-heading {
+  position: absolute;
+  left: -1.5em;
+  top: -1.5em;
+  width: 3em;
+  height: 3em;
+  transition: transform 0.2s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .map-rider-heading {
+    transition: none;
+  }
+}
+
+.map-rider-heading path {
+  fill: var(--me);
+  stroke: var(--onme);
+  stroke-width: 2.4;
+  stroke-linejoin: round;
+}
+
+.map-rider-accuracy {
+  position: absolute;
+  left: 0;
+  top: 0;
+  box-sizing: border-box;
+  border: 0.09em solid var(--meline);
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--meline) 12%, transparent);
+  transform: translate(-50%, -50%);
+}
+
+.map-rider-accuracy-wide {
+  background: color-mix(in srgb, var(--meline) 6%, transparent);
+}
+
+.map-place {
+  display: block;
+  width: 2.25em;
+  height: 2.25em;
+  transform: translateY(-46%);
+}
+
+.map-place-body {
+  fill: var(--ongate);
+  stroke: var(--bg);
+  stroke-width: 1.4;
+}
+
+.map-place-hole {
+  fill: var(--gate);
+}
+
+.map-candidate {
+  display: block;
+  width: 2.75em;
+  height: 2.75em;
+}
+
+.map-candidate-halo {
+  fill: none;
+  stroke: var(--bg);
+  stroke-width: 4.4;
+  stroke-linecap: round;
+}
+
+.map-candidate-ring {
+  fill: none;
+  stroke: var(--btn);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+}

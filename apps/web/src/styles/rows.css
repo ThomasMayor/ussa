@@ -1,0 +1,357 @@
+.stop-group-header {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  gap: 0.25em 0.5em;
+  padding: 0.5em 0.75em;
+  background: var(--surface);
+  border-bottom: 1px solid var(--rule);
+}
+
+.stop-group-title {
+  flex: 1 1 auto;
+  min-width: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25em 0.5em;
+  margin: 0;
+  font-size: 1em;
+}
+
+.stop-group-name {
+  flex: 1 1 6em;
+  min-width: 0;
+  line-height: 1.25;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.stop-group-modes {
+  display: inline-flex;
+  gap: 0.25em;
+}
+
+.stop-group-mode {
+  flex: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.5em;
+  height: 1.5em;
+}
+
+.stop-group-mode svg {
+  width: 0.9em;
+  height: 0.9em;
+}
+
+.stop-group-distance {
+  font-size: 0.8125em;
+  line-height: 1.3;
+  font-weight: 600;
+  color: var(--ink2);
+  white-space: nowrap;
+}
+
+.stop-empty {
+  margin: 0;
+  padding: 0.75em 0.75em 0.875em;
+  border-bottom: 1px solid var(--rule);
+  font-size: 0.875em;
+  line-height: 1.3;
+  font-weight: 500;
+  color: var(--ink2);
+}
+
+.way-out {
+  --badge-size: 2.875em;
+  position: relative;
+  border-bottom: 1px solid var(--rule);
+}
+
+.way-out-row {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: var(--badge-size) minmax(7.5em, 1fr) auto;
+  column-gap: 0.5em;
+  row-gap: 0.25em;
+  align-items: center;
+  min-height: 4.375em;
+  padding: 0.3125em 0.625em 0.3125em 0.75em;
+  background: var(--bg);
+}
+
+.way-out-row-opens {
+  cursor: pointer;
+}
+
+.way-out-row-opens:active:not(:has(button:active)) {
+  background: var(--surface);
+}
+
+.line-badge {
+  width: var(--badge-size);
+  height: var(--badge-size);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.06em;
+}
+
+.line-badge-round {
+  border-radius: 50%;
+}
+
+.line-badge-rounded {
+  border-radius: 0.56em;
+}
+
+.line-badge-square {
+  border-radius: 0.2em;
+}
+
+.line-badge-coloured {
+  background: var(--line-fill);
+}
+
+.line-badge-text-black {
+  color: #000;
+}
+
+.line-badge-text-white {
+  color: #fff;
+}
+
+.line-badge-mode-bus {
+  background: var(--bus);
+  color: var(--onmode);
+}
+
+.line-badge-mode-tram {
+  background: var(--tram);
+  color: var(--onmode);
+}
+
+.line-badge-mode-train {
+  background: var(--train);
+  color: var(--onmode);
+}
+
+.line-badge-mode-boat {
+  background: var(--boat);
+  color: var(--onmode);
+}
+
+.line-badge-mode-cable {
+  background: var(--cable);
+  color: var(--onmode);
+}
+
+.line-badge-icon {
+  width: 1.0625em;
+  height: 1.0625em;
+}
+
+.line-code {
+  font-size: 1em;
+  line-height: 1;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.line-code-wide {
+  font-size: 0.8em;
+}
+
+.line-code-long {
+  font-size: 0.66em;
+}
+
+.way-out-main {
+  position: relative;
+  anchor-scope: --way-out-heading;
+}
+
+.way-out-main,
+.other-stop-main {
+  min-width: 0;
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.way-out-heading {
+  anchor-name: --way-out-heading;
+  font-size: 1.0625em;
+  line-height: 1.235;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.way-out-open {
+  display: inline;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.way-out-open:focus-visible {
+  outline: 0.19em solid var(--focus);
+  outline-offset: 0.12em;
+  border-radius: 0.2em;
+}
+
+.way-out-meta:has(> .other-stops-toggle) {
+  padding-bottom: 0.1875em;
+}
+
+.way-out-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.06em 0.375em;
+  color: var(--ink2);
+}
+
+.way-out-stop,
+.other-stop-also,
+.way-out-distance {
+  font-size: 0.8125em;
+  line-height: 1.31;
+}
+
+.way-out-stop {
+  font-weight: 600;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+.other-stop-also,
+.way-out-distance {
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.platform-sign {
+  padding: 0 0.35em;
+  border: 0.13em solid var(--ink2);
+  border-radius: 0.35em;
+  font-size: 0.72em;
+  line-height: 1.15;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.row-note {
+  font-size: 0.72em;
+  line-height: 1.3;
+  font-weight: 600;
+  color: var(--ink2);
+  overflow-wrap: anywhere;
+}
+
+.other-stops-toggle {
+  flex: none;
+  width: max(48px, 4.2em);
+  height: max(24px, 1.4em);
+  display: inline-flex;
+  justify-content: center;
+  align-items: flex-start;
+  margin-bottom: calc(1.4em - max(24px, 1.4em));
+  margin-inline: calc((2.8em - max(48px, 4.2em)) / 2);
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  font: 700 0.72em/1 var(--font);
+  cursor: pointer;
+}
+
+.other-stops-toggle::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  top: anchor(--way-out-heading bottom);
+  bottom: 0;
+  width: max(48px, 4.2em);
+}
+
+.other-stops-chip {
+  height: 1.4em;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.06em;
+  padding: 0 0.2em 0 0.5em;
+  border-radius: 0.7em;
+  background: var(--surface);
+}
+
+.other-stops-chip svg {
+  width: 0.9em;
+  height: 0.9em;
+}
+
+.other-stops-toggle:focus-visible {
+  outline: none;
+}
+
+.other-stops-toggle:focus-visible .other-stops-chip {
+  outline: 0.25em solid var(--focus);
+  outline-offset: 0.15em;
+}
+
+.other-stops {
+  grid-column: 1 / -1;
+  margin: 0.25em -0.625em -0.3125em -0.75em;
+  background: var(--surface);
+}
+
+.other-stop {
+  display: grid;
+  grid-template-columns: var(--badge-size) minmax(7.5em, 1fr) auto;
+  column-gap: 0.5em;
+  align-items: center;
+  min-height: 3.5em;
+  padding: 0.3125em 0.625em 0.3125em 0.75em;
+  border-top: 1px solid var(--rule);
+}
+
+.other-stop-main {
+  grid-column: 2;
+}
+
+@container screen (width < 20em) {
+  .way-out-row,
+  .other-stop {
+    grid-template-columns: var(--badge-size) minmax(0, 1fr);
+  }
+
+  .way-out-row > .way-out-times,
+  .other-stop > .way-out-times {
+    grid-column: 1 / -1;
+  }
+}
+
+.fresh-sweep {
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  height: 0;
+  pointer-events: none;
+}
+
+.fresh-sweep-bar {
+  height: 0.2em;
+  transform-origin: left;
+  background: var(--live);
+  opacity: 0;
+}

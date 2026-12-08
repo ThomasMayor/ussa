@@ -1,0 +1,176 @@
+.state-ways {
+  display: contents;
+}
+
+.board-scroller,
+.screen-body,
+.settings-body,
+.search-list {
+  container: list / inline-size;
+}
+
+.departures,
+.stop-groups,
+.favourites-list,
+.start-choices,
+.settings-sections,
+.search-results {
+  display: grid;
+  grid-template-columns: minmax(0, var(--reading-width));
+  justify-content: center;
+  align-content: start;
+}
+
+.stop-group .departures {
+  display: block;
+}
+
+@container list (width >= 44em) {
+  .departures,
+  .stop-groups,
+  .favourites-list:not(.favourites-list-editing),
+  .start-choices,
+  .settings-sections,
+  .search-results {
+    grid-template-columns: repeat(2, minmax(0, var(--reading-width)));
+  }
+
+  .way-out {
+    overflow-x: clip;
+  }
+}
+
+@container list (width >= 75em) {
+  .departures,
+  .stop-groups,
+  .favourites-list:not(.favourites-list-editing),
+  .settings-sections,
+  .search-results {
+    grid-template-columns: repeat(3, minmax(0, var(--reading-width)));
+  }
+}
+
+@container list (width >= 100em) {
+  .departures,
+  .stop-groups,
+  .favourites-list:not(.favourites-list-editing),
+  .search-results {
+    grid-template-columns: repeat(4, minmax(0, var(--reading-width)));
+  }
+}
+
+.help-body,
+.about-body {
+  padding-inline: max(0px, (100% - var(--reading-width) - var(--inset-left) - var(--inset-right)) / 2);
+}
+
+.state-message {
+  padding-inline: max(
+    var(--state-message-side),
+    (100% - var(--reading-width) - var(--inset-left) - var(--inset-right)) / 2
+  );
+}
+
+.board-scroller > .save-position-place,
+.app-menu-entries {
+  width: 100%;
+  max-width: var(--reading-width);
+  margin-inline: auto;
+}
+
+@container screen (width >= 43em) and (height < 30em) {
+  :is(main:not(.board-side-by-side), .board-side-by-side:has(> .map-strip), .favourites-place)
+    > .state-message:has(> .state-ways:not(:empty)) {
+    flex-direction: row;
+    align-items: flex-start;
+    padding-inline: max(
+      var(--state-message-side),
+      (100% - 2 * var(--reading-width) - var(--inset-left) - var(--inset-right)) / 2
+    );
+  }
+
+  :is(main:not(.board-side-by-side), .board-side-by-side:has(> .map-strip), .favourites-place)
+    > .state-message:has(> .state-ways:not(:empty))
+    > :is(.state-card, .state-ways) {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  :is(main:not(.board-side-by-side), .board-side-by-side:has(> .map-strip), .favourites-place)
+    > .state-message:has(> .state-ways:not(:empty))
+    > .state-ways {
+    display: flex;
+    flex-direction: column;
+    gap: inherit;
+  }
+}
+
+@container screen (height < 16em) {
+  .board-header {
+    min-height: max(48px, 3em);
+  }
+}
+
+.board-side-by-side {
+  container: screen / inline-size;
+  padding-left: var(--map-pane);
+}
+
+.board-side-by-side:has(> .map-strip) {
+  padding-left: 0;
+}
+
+.board-side-by-side:not(:has(> .map-strip)) > :not(.map-panel) {
+  --inset-left: 0px;
+}
+
+.board-side-by-side > .map-panel {
+  --inset-right: 0px;
+  --map-inset-top: var(--inset-top);
+  --map-inset-bottom: var(--inset-bottom);
+  position: absolute;
+  left: 0;
+  top: calc(-1 * var(--inset-top));
+  bottom: 0;
+  width: var(--map-pane);
+  height: auto;
+  border-right: 1px solid var(--rule);
+  border-bottom: 0;
+}
+
+.board-side-by-side > .map-panel-opening {
+  animation: map-pane-in 0.18s ease-out;
+}
+
+.board-side-by-side > .map-panel-closing {
+  animation: map-pane-out 0.18s ease-out forwards;
+}
+
+@keyframes map-pane-in {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+}
+
+@keyframes map-pane-out {
+  to {
+    clip-path: inset(0 100% 0 0);
+  }
+}
+
+.app-shell:has(> .board-side-by-side > .map-panel) > .app-menu {
+  --inset-left: 0px;
+  left: var(--map-pane);
+}
+
+.app-shell:has(> .board-side-by-side > .map-panel) > .update-message {
+  left: calc(var(--map-pane) + 0.75em);
+  max-width: calc(100% - var(--map-pane) - 5.5em - var(--inset-right));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .board-side-by-side > .map-panel-opening,
+  .board-side-by-side > .map-panel-closing {
+    animation: none;
+  }
+}

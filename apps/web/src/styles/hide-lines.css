@@ -1,0 +1,150 @@
+.departures {
+  overflow-x: clip;
+}
+
+.way-out-swipeable {
+  touch-action: pan-y pinch-zoom;
+}
+
+.swipe-underlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  padding: 0 0.875em;
+  background: var(--surface);
+  color: var(--ink2);
+}
+
+.swipe-underlay-from-left {
+  justify-content: flex-start;
+}
+
+.swipe-underlay-from-right {
+  justify-content: flex-end;
+}
+
+.swipe-underlay-past {
+  background: var(--gate);
+  color: var(--ongate);
+}
+
+.swipe-label {
+  max-width: calc(50% - 0.875em);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+  font-size: 0.875em;
+  line-height: 1.3;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.swipe-label svg,
+.swipe-chip svg {
+  flex: none;
+  width: 1.25em;
+  height: 1.25em;
+}
+
+.swipe-chip {
+  position: absolute;
+  top: 0.25em;
+  right: 0.5em;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375em;
+  max-width: calc(100% - 1em);
+  padding: 0.25em 0.625em;
+  border-radius: 0.7em;
+  background: var(--gate);
+  color: var(--ongate);
+  font-size: 0.8125em;
+  line-height: 1.3;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.line-badge-button {
+  position: relative;
+  z-index: 1;
+  width: var(--badge-size);
+  height: var(--badge-size);
+  padding: 0;
+  border: 0;
+  border-radius: 0.6em;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.line-badge-button::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  right: 0;
+  width: max(48px, 100%);
+  height: max(48px, 100%);
+  transform: translateY(-50%);
+}
+
+.line-badge-button:focus-visible {
+  outline: 0.19em solid var(--focus);
+  outline-offset: 0.12em;
+}
+
+.line-actions {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.375em 0.75em;
+  padding: 0.375em 0.875em 0.5em;
+  background: var(--surface);
+}
+
+.line-actions-hide {
+  flex: 0 1 auto;
+  min-width: 0;
+  min-height: max(48px, 3em);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375em;
+  padding: 0 0.875em;
+  border: 0;
+  border-radius: 0.7em;
+  background: var(--btn);
+  color: var(--onbtn);
+  font: 700 0.9375em/1.2 var(--font);
+  cursor: pointer;
+}
+
+.line-actions-hide svg {
+  flex: none;
+  width: 1.2em;
+  height: 1.2em;
+}
+
+.line-actions-hide span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+
+.line-actions-hide:focus-visible {
+  outline: 0.19em solid var(--focus);
+  outline-offset: 0.12em;
+}
+
+.line-actions-hint {
+  flex: 1 1 8em;
+  min-width: 0;
+  color: var(--ink2);
+  font-size: 0.8125em;
+  line-height: 1.3;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}

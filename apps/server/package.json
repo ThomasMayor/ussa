@@ -1,0 +1,29 @@
+{
+  "name": "@nearby-departures/server",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc -p tsconfig.json",
+    "dev": "tsx watch --env-file-if-exists=../../.env src/main.ts",
+    "build": "vite build && tsx scripts/check-bundle.ts",
+    "start": "node dist/main.js",
+    "start:local": "node --env-file=../../.env dist/main.js",
+    "extract-french-stations": "tsx scripts/extract-french-stations.ts",
+    "build-tpg-colour-copy": "tsx scripts/build-tpg-colour-copy.ts",
+    "refresh-tpg-colour-copy": "tsx scripts/refresh-tpg-colour-copy.ts",
+    "measure-latency": "tsx scripts/measure-latency.ts"
+  },
+  "dependencies": {
+    "@fastify/compress": "9.3.0",
+    "@fastify/static": "10.1.11",
+    "fastify": "5.12.8",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@nearby-departures/core": "workspace:*",
+    "@nearby-departures/ojp": "workspace:*",
+    "qr": "0.7.2",
+    "vite": "8.3.8"
+  }
+}

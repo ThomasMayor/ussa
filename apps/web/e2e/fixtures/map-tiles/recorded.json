@@ -1,0 +1,249 @@
+[
+  {
+    "tile": "14-8470-5814",
+    "status": 200,
+    "bytes": 251282,
+    "headers": {
+      "content-type": "application/vnd.mapbox-vector-tile",
+      "content-encoding": "br",
+      "content-length": "119206",
+      "cache-control": "public,max-age=300,stale-while-revalidate=3600,stale-if-error=86400",
+      "last-modified": "Tue, 01 Dec 2026 09:25:11 GMT",
+      "age": "0"
+    }
+  },
+  {
+    "tile": "14-8470-5815",
+    "status": 200,
+    "bytes": 218752,
+    "headers": {
+      "content-type": "application/vnd.mapbox-vector-tile",
+      "content-encoding": "br",
+      "content-length": "104627",
+      "cache-control": "public,max-age=300,stale-while-revalidate=3600,stale-if-error=86400",
+      "last-modified": "Tue, 01 Dec 2026 09:25:11 GMT",
+      "age": "0"
+    }
+  },
+  {
+    "tile": "14-8470-5816",
+    "status": 200,
+    "bytes": 266585,
+    "headers": {
+      "content-type": "application/vnd.mapbox-vector-tile",
+      "content-encoding": "br",
+      "content-length": "125381",
+      "cache-control": "public,max-age=300,stale-while-revalidate=3600,stale-if-error=86400",
+      "last-modified": "Mon, 30 Nov 2026 19:39:17 GMT",
+      "age": "0"
+    }
+  },
+  {
+    "tile": "14-8470-5817",
+    "status": 200,
+    "bytes": 239672,
+    "headers": {
+      "content-type": "application/vnd.mapbox-vector-tile",
+      "content-encoding": "br",
+      "content-length": "119450",
+      "cache-control": "public,max-age=300,stale-while-revalidate=3600,stale-if-error=86400",
+      "last-modified": "Mon, 30 Nov 2026 19:39:18 GMT",
+      "age": "0"
+    }
+  },
+  {
+    "tile": "14-8471-5814",
+    "status": 200,
+    "bytes": 326947,
+    "headers": {
+      "content-type": "application/vnd.mapbox-vector-tile",
+      "content-encoding": "br",
+      "content-length": "150716",
+      "cache-control": "public,max-age=300,stale-while-revalidate=3600,stale-if-error=86400",
+      "last-modified": "Mon, 30 Nov 2026 07:03:06 GMT",
+      "age": "0"
+    }
+  },
+  {
+    "tile": "14-8471-5815",
+    "status": 200,
+    "bytes": 457118,
+    "headers": {
+      "content-type": "application/vnd.mapbox-vector-tile",
+      "content-encoding": "br",
+      "content-length": "208480",
+      "cache-control": "public,max-age=300,stale-while-revalidate=3600,stale-if-error=86400",
+      "last-modified": "Sun, 29 Nov 2026 21:33:34 GMT",
+      "age": "0"
+    }
+  },
+  {
+    "tile": "14-8471-5816",
+    "status": 200,
+    "bytes": 298281,
+    "headers": {
+      "content-type": "application/vnd.mapbox-vector-tile",
+      "content-encoding": "br",
+      "content-length": "144106",
+      "cache-control": "public,max-age=300,stale-while-revalidate=3600,stale-if-error=86400",
+      "last-modified": "Mon, 30 Nov 2026 04:37:07 GMT",
+      "age": "0"
+    }
+  },
+  {
+    "tile": "14-8471-5817",
+    "status": 200,
+    "bytes": 175384,
+    "headers": {
+      "content-type": "application/vnd.mapbox-vector-tile",
+      "content-encoding": "br",
+      "content-length": "92288",
+      "cache-control": "public,max-age=300,stale-while-revalidate=3600,stale-if-error=86400",
+      "last-modified": "Sun, 29 Nov 2026 14:54:22 GMT",
+      "age": "0"
+    }
+  },
+  {
+    "tile": "14-8472-5814",
+    "status": 200,
+    "bytes": 22444,
+    "headers": {
+      "content-type": "application/vnd.mapbox-vector-tile",
+      "content-encoding": "br",
+      "content-length": "12007",
+      "cache-control": "public,max-age=300,stale-while-revalidate=3600,stale-if-error=86400",
+      "last-modified": "Sat, 28 Nov 2026 07:53:52 GMT",
+      "age": "0"
+    }
+  },
+  {
+    "tile": "14-8472-5815",
+    "status": 200,
+    "bytes": 261935,
+    "headers": {
+      "content-type": "application/vnd.mapbox-vector-tile",
+      "content-encoding": "br",
+      "content-length": "124527",
+      "cache-control": "public,max-age=300,stale-while-revalidate=3600,stale-if-error=86400",
+      "last-modified": "Mon, 30 Nov 2026 17:23:32 GMT",
+      "age": "0"
+    }
+  },
+  {
+    "tile": "14-8472-5816",
+    "status": 200,
+    "bytes": 153030,
+    "headers": {
+      "content-type": "application/vnd.mapbox-vector-tile",
+      "content-encoding": "br",
+      "content-length": "76678",
+      "cache-control": "public,max-age=300,stale-while-revalidate=3600,stale-if-error=86400",
+      "last-modified": "Sat, 28 Nov 2026 07:53:52 GMT",
+      "age": "0"
+    }
+  },
+  {
+    "tile": "14-8472-5817",
+    "status": 200,
+    "bytes": 100430,
+    "headers": {
+      "content-type": "application/vnd.mapbox-vector-tile",
+      "content-encoding": "br",
+      "content-length": "51339",
+      "cache-control": "public,max-age=300,stale-while-revalidate=3600,stale-if-error=86400",
+      "last-modified": "Tue, 24 Nov 2026 12:51:17 GMT",
+      "age": "0"
+    }
+  },
+  {
+    "tile": "14-8475-5816",
+    "status": 200,
+    "bytes": 303406,
+    "headers": {
+      "content-type": "application/vnd.mapbox-vector-tile",
+      "content-encoding": "br",
+      "content-length": "137403",
+      "cache-control": "public,max-age=300,stale-while-revalidate=3600,stale-if-error=86400",
+      "last-modified": "Mon, 30 Nov 2026 18:59:20 GMT",
+      "age": "0"
+    }
+  },
+  {
+    "tile": "13-4235-2907",
+    "status": 200,
+    "bytes": 368523,
+    "headers": {
+      "content-type": "application/vnd.mapbox-vector-tile",
+      "content-encoding": "br",
+      "content-length": "150703",
+      "cache-control": "public,max-age=300,stale-while-revalidate=3600,stale-if-error=86400",
+      "last-modified": "Tue, 01 Dec 2026 09:25:13 GMT",
+      "age": "0"
+    }
+  },
+  {
+    "tile": "12-2117-1453",
+    "status": 200,
+    "bytes": 220664,
+    "headers": {
+      "content-type": "application/vnd.mapbox-vector-tile",
+      "content-encoding": "br",
+      "content-length": "121861",
+      "cache-control": "public,max-age=300,stale-while-revalidate=3600,stale-if-error=86400",
+      "last-modified": "Tue, 01 Dec 2026 10:17:26 GMT",
+      "age": "3293"
+    }
+  },
+  {
+    "tile": "11-1058-726",
+    "status": 200,
+    "bytes": 285570,
+    "headers": {
+      "content-type": "application/vnd.mapbox-vector-tile",
+      "content-encoding": "br",
+      "content-length": "168960",
+      "cache-control": "public,max-age=300,stale-while-revalidate=3600,stale-if-error=86400",
+      "last-modified": "Tue, 01 Dec 2026 11:12:48 GMT",
+      "age": "0"
+    }
+  },
+  {
+    "tile": "10-529-363",
+    "status": 200,
+    "bytes": 536624,
+    "headers": {
+      "content-type": "application/vnd.mapbox-vector-tile",
+      "content-encoding": "br",
+      "content-length": "293791",
+      "cache-control": "public,max-age=300,stale-while-revalidate=3600,stale-if-error=86400",
+      "last-modified": "Tue, 01 Dec 2026 10:17:41 GMT",
+      "age": "0"
+    }
+  },
+  {
+    "tile": "9-264-181",
+    "status": 200,
+    "bytes": 408610,
+    "headers": {
+      "content-type": "application/vnd.mapbox-vector-tile",
+      "content-encoding": "br",
+      "content-length": "212867",
+      "cache-control": "public,max-age=300,stale-while-revalidate=3600,stale-if-error=86400",
+      "last-modified": "Mon, 30 Nov 2026 23:28:49 GMT",
+      "age": "0"
+    }
+  },
+  {
+    "tile": "14-6000-6000",
+    "status": 200,
+    "bytes": 35,
+    "headers": {
+      "content-type": "application/vnd.mapbox-vector-tile",
+      "content-encoding": "br",
+      "content-length": "40",
+      "cache-control": "public,max-age=300,stale-while-revalidate=3600,stale-if-error=86400",
+      "last-modified": "Tue, 01 Dec 2026 11:34:49 GMT",
+      "age": "0"
+    }
+  }
+]

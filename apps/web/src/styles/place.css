@@ -1,0 +1,190 @@
+.place-band {
+  flex: none;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.25em 0.5em;
+  box-sizing: border-box;
+  min-height: max(48px, 3em);
+  padding: calc(0.125em + 2px) 0.375em 0.125em 0.875em;
+  box-shadow: inset 0 2px var(--ongate);
+  background: var(--gate);
+  color: var(--ongate);
+}
+
+.place-band > svg {
+  flex: none;
+  width: 1.4em;
+  height: 1.4em;
+}
+
+.place-band-text {
+  flex: 1 1 7em;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 0.125em 0;
+}
+
+.place-band-name {
+  margin: 0;
+  font-size: 1em;
+  line-height: 1.25;
+  font-weight: 700;
+  outline: none;
+  overflow-wrap: anywhere;
+}
+
+.place-band-around {
+  margin: 0;
+  font-size: 0.8125em;
+  line-height: 1.3;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.place-band-around strong {
+  font-weight: 700;
+}
+
+.place-band-save {
+  flex: none;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: max(48px, 3em);
+  height: max(48px, 3em);
+  margin-right: max(0px, 24px - 0.5em);
+  padding: 0;
+  border: 0;
+  border-radius: 0.75em;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.place-band-save svg {
+  width: 1.5em;
+  height: 1.5em;
+}
+
+.place-band-back {
+  flex: none;
+  box-sizing: border-box;
+  display: inline-flex;
+  align-items: center;
+  min-height: max(48px, 3.2em);
+  padding: 0 0.93em;
+  border: 0.13em solid var(--ongate);
+  border-radius: 0.7em;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 0.9375em;
+  line-height: 1.2;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.place-band-save:focus-visible {
+  outline: 0.19em solid var(--focus);
+  outline-offset: -0.25em;
+}
+
+.place-band-back:focus-visible {
+  outline: 0.19em solid var(--focus);
+  outline-offset: 0.06em;
+}
+
+.save-position-place {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.board-scroller > .save-position-place {
+  padding: 0.875em;
+}
+
+.save-position {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  width: 100%;
+  min-height: max(48px, 2.83em);
+  padding: 0.4em 1em;
+  border: 0.13em solid var(--ink2);
+  border-radius: 0.7em;
+  background: transparent;
+  color: var(--ink);
+  font: 700 1.0625em/1.2 var(--font);
+  cursor: pointer;
+}
+
+.save-position svg {
+  flex: none;
+  width: 1.4em;
+  height: 1.4em;
+}
+
+.save-position-label {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.save-position:focus-visible {
+  outline: 0.19em solid var(--focus);
+  outline-offset: 0.12em;
+}
+
+.save-position-confirm {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375em;
+  padding: 0.875em;
+  border-radius: 0.9em;
+  background: var(--gate);
+  color: var(--ongate);
+}
+
+.save-position-confirm-title {
+  margin: 0;
+  font-size: 1.0625em;
+  line-height: 1.25;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.save-position-confirm-text {
+  margin: 0;
+  font-size: 0.875em;
+  line-height: 1.3;
+}
+
+.save-position-confirm-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em 0.75em;
+  margin-top: 0.375em;
+}
+
+.save-position-confirm-actions .state-action {
+  flex: 1 1 8em;
+  border-color: var(--ongate);
+  color: var(--ongate);
+}
+
+.save-position-confirm-actions .state-action-primary {
+  border-color: transparent;
+  color: var(--onbtn);
+}
+
+.save-position-busy,
+.place-band-save[aria-busy='true'] {
+  opacity: 0.55;
+}

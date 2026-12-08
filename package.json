@@ -1,0 +1,36 @@
+{
+  "name": "nearby-departures",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "packageManager": "pnpm@12.21.0",
+  "engines": {
+    "node": ">=26 <27"
+  },
+  "scripts": {
+    "check-node": "node tooling/check-node.mjs",
+    "typecheck": "node tooling/check-node.mjs && tsc -p tsconfig.json && pnpm -r typecheck",
+    "lint": "node tooling/check-node.mjs && eslint . --max-warnings 0",
+    "test": "node tooling/check-node.mjs && vitest run",
+    "test:related": "node tooling/check-node.mjs && vitest related --run",
+    "e2e": "node tooling/check-node.mjs && pnpm --filter @nearby-departures/web e2e",
+    "hand-test": "pnpm --filter @nearby-departures/web build && pnpm --filter @nearby-departures/server build && pnpm --filter @nearby-departures/server start:local 2>&1 | tee /tmp/nearby-departures-server.log",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "code-coverage": "pnpm exec vitest run --testTimeout=60000 --coverage.enabled --coverage.reportOnFailure --coverage.include='packages/*/src/**' --coverage.include='apps/*/src/**'"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "@stylistic/eslint-plugin": "6.0.1",
+    "@types/node": "26.6.6",
+    "@vitest/coverage-v8": "5.1.0",
+    "eslint": "10.15.0",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "globals": "17.14.0",
+    "prettier": "3.10.1",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.73.0",
+    "vitest": "5.1.0"
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "measuredOn": "2026-11-21",
+  "note": "Operator brand and line colours used to check the app's own colours (CIEDE2000). TPG line colours are in data-tpg-line-colours.json. Sources: tpg.ch, @sbb-esta/lyne-design-tokens 2.1.3, Léman Express logo and site, cgn.ch CSS, tac-mobilites.fr CSS, unireso theme colour, OpenStreetMap route colours, fr.wikipedia. Never use any of these in the app's own palette or brand.",
+  "references": {
+    "TPG-brand": [
+      {
+        "name": "logo.svg",
+        "colour": "#FD5312"
+      },
+      {
+        "name": "site accent",
+        "colour": "#FD7512"
+      }
+    ],
+    "SBB-brand": [
+      {
+        "name": "red",
+        "colour": "#EB0000"
+      },
+      {
+        "name": "red85",
+        "colour": "#FF3838"
+      },
+      {
+        "name": "red125",
+        "colour": "#C60018"
+      },
+      {
+        "name": "red150",
+        "colour": "#A20013"
+      }
+    ],
+    "LEX-line(frwiki)": [
+      {
+        "name": "L1",
+        "colour": "#E4003A"
+      },
+      {
+        "name": "L2",
+        "colour": "#0085CD"
+      },
+      {
+        "name": "L3",
+        "colour": "#64B32E"
+      },
+      {
+        "name": "L4",
+        "colour": "#F8B000"
+      },
+      {
+        "name": "L5",
+        "colour": "#C0086F"
+      },
+      {
+        "name": "L6",
+        "colour": "#009AAB"
+      },
+      {
+        "name": "L7",
+        "colour": "#2B4B1B"
+      }
+    ],
+    "LEX-line(OSM)": [
+      {
+        "name": "L1",
+        "colour": "#BF3527"
+      },
+      {
+        "name": "L2",
+        "colour": "#0085C4"
+      },
+      {
+        "name": "L3",
+        "colour": "#6C9D40"
+      },
+      {
+        "name": "L4",
+        "colour": "#DC911B"
+      },
+      {
+        "name": "L5",
+        "colour": "#C72A80"
+      },
+      {
+        "name": "L6",
+        "colour": "#00B3B9"
+      },
+      {
+        "name": "L7",
+        "colour": "#274920"
+      }
+    ],
+    "LEX-brand": [
+      {
+        "name": "Pantone 301 fjord blue (frwiki default)",
+        "colour": "#004B87"
+      },
+      {
+        "name": "site main",
+        "colour": "#00427E"
+      },
+      {
+        "name": "logo light blue",
+        "colour": "#009CDD"
+      },
+      {
+        "name": "logo grey",
+        "colour": "#384050"
+      },
+      {
+        "name": "wp primary",
+        "colour": "#0D5EA6"
+      }
+    ],
+    "CGN-brand": [
+      {
+        "name": "site main",
+        "colour": "#193B79"
+      },
+      {
+        "name": "site accent",
+        "colour": "#C3004A"
+      },
+      {
+        "name": "site blue",
+        "colour": "#006BB4"
+      }
+    ],
+    "CGN-line(OSM)": [
+      {
+        "name": "N1",
+        "colour": "#E04A5E"
+      },
+      {
+        "name": "N2",
+        "colour": "#25B155"
+      },
+      {
+        "name": "N3",
+        "colour": "#FFC700"
+      },
+      {
+        "name": "N4",
+        "colour": "#1187B3"
+      }
+    ],
+    "Mouettes(OSM)": [
+      {
+        "name": "M1-M4",
+        "colour": "#1E90FF"
+      }
+    ],
+    "TAC-brand": [
+      {
+        "name": "brand-600",
+        "colour": "#2273B9"
+      },
+      {
+        "name": "brand-500",
+        "colour": "#2E86C9"
+      },
+      {
+        "name": "brand-700",
+        "colour": "#1A548A"
+      },
+      {
+        "name": "secondary-600",
+        "colour": "#227F77"
+      }
+    ],
+    "TAC-line(OSM)": [
+      {
+        "name": "T1",
+        "colour": "#0077C8"
+      },
+      {
+        "name": "T2",
+        "colour": "#FFE400"
+      },
+      {
+        "name": "4",
+        "colour": "#F39600"
+      },
+      {
+        "name": "4",
+        "colour": "#EA5701"
+      },
+      {
+        "name": "5",
+        "colour": "#651F82"
+      },
+      {
+        "name": "5",
+        "colour": "#A13187"
+      },
+      {
+        "name": "6",
+        "colour": "#007738"
+      },
+      {
+        "name": "7",
+        "colour": "#A25100"
+      },
+      {
+        "name": "8",
+        "colour": "#E5007B"
+      },
+      {
+        "name": "A",
+        "colour": "#FF2F6E"
+      },
+      {
+        "name": "B",
+        "colour": "#F49800"
+      }
+    ],
+    "unireso-brand": [
+      {
+        "name": "theme-color",
+        "colour": "#1BB0CE"
+      },
+      {
+        "name": "red",
+        "colour": "#E02328"
+      }
+    ],
+    "LEX-brand (logo, measured)": [
+      {
+        "name": "logo",
+        "colour": "#0B4B87"
+      }
+    ]
+  }
+}

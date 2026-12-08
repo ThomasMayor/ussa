@@ -1,0 +1,566 @@
+{
+  "source": "https://www.tpg.ch/fr/lignes",
+  "fetchedOn": "2026-11-21",
+  "operatorRef": "ojp:881",
+  "note": "Snapshot for design work only; the app reads the live page. text is black or white, whichever contrasts more with background.",
+  "lines": {
+    "1": {
+      "type": "autobus",
+      "background": "#5A1E82",
+      "text": "#FFFFFF",
+      "contrast": 10.81
+    },
+    "2": {
+      "type": "trolleybus",
+      "background": "#D2DB4A",
+      "text": "#000000",
+      "contrast": 13.97
+    },
+    "3": {
+      "type": "trolleybus",
+      "background": "#B82F89",
+      "text": "#FFFFFF",
+      "contrast": 5.52
+    },
+    "5": {
+      "type": "autobus",
+      "background": "#00ACE7",
+      "text": "#000000",
+      "contrast": 8.05
+    },
+    "6": {
+      "type": "trolleybus",
+      "background": "#008CBE",
+      "text": "#000000",
+      "contrast": 5.49
+    },
+    "7": {
+      "type": "trolleybus",
+      "background": "#00A828",
+      "text": "#000000",
+      "contrast": 6.63
+    },
+    "8": {
+      "type": "autobus",
+      "background": "#84471C",
+      "text": "#FFFFFF",
+      "contrast": 7.24
+    },
+    "9": {
+      "type": "autobus",
+      "background": "#E2001D",
+      "text": "#FFFFFF",
+      "contrast": 4.94
+    },
+    "10": {
+      "type": "trolleybus",
+      "background": "#006E3D",
+      "text": "#FFFFFF",
+      "contrast": 6.37
+    },
+    "11": {
+      "type": "autobus",
+      "background": "#82419E",
+      "text": "#FFFFFF",
+      "contrast": 6.56
+    },
+    "12": {
+      "type": "tramway",
+      "background": "#F5A300",
+      "text": "#000000",
+      "contrast": 10.12
+    },
+    "14": {
+      "type": "tramway",
+      "background": "#5A1E82",
+      "text": "#FFFFFF",
+      "contrast": 10.81
+    },
+    "15": {
+      "type": "tramway",
+      "background": "#84471C",
+      "text": "#FFFFFF",
+      "contrast": 7.24
+    },
+    "17": {
+      "type": "tramway",
+      "background": "#00ACE7",
+      "text": "#000000",
+      "contrast": 8.05
+    },
+    "18": {
+      "type": "tramway",
+      "background": "#B82F89",
+      "text": "#FFFFFF",
+      "contrast": 5.52
+    },
+    "19": {
+      "type": "trolleybus",
+      "background": "#A05909",
+      "text": "#FFFFFF",
+      "contrast": 5.35
+    },
+    "20": {
+      "type": "autobus",
+      "background": "#00A828",
+      "text": "#000000",
+      "contrast": 6.63
+    },
+    "21": {
+      "type": "autobus",
+      "background": "#78003C",
+      "text": "#FFFFFF",
+      "contrast": 11.27
+    },
+    "22": {
+      "type": "autobus",
+      "background": "#5A1E82",
+      "text": "#FFFFFF",
+      "contrast": 10.81
+    },
+    "23": {
+      "type": "autobus",
+      "background": "#B82F89",
+      "text": "#FFFFFF",
+      "contrast": 5.52
+    },
+    "25": {
+      "type": "autobus",
+      "background": "#A05909",
+      "text": "#FFFFFF",
+      "contrast": 5.35
+    },
+    "28": {
+      "type": "autobus",
+      "background": "#82419E",
+      "text": "#FFFFFF",
+      "contrast": 6.56
+    },
+    "30": {
+      "type": "autobus",
+      "background": "#00B0A4",
+      "text": "#000000",
+      "contrast": 7.75
+    },
+    "31": {
+      "type": "autobus",
+      "background": "#00B0A4",
+      "text": "#000000",
+      "contrast": 7.75
+    },
+    "32": {
+      "type": "autobus",
+      "background": "#89CBBE",
+      "text": "#000000",
+      "contrast": 11.35
+    },
+    "33": {
+      "type": "autobus",
+      "background": "#00B0A4",
+      "text": "#000000",
+      "contrast": 7.75
+    },
+    "34": {
+      "type": "autobus",
+      "background": "#89CBBE",
+      "text": "#000000",
+      "contrast": 11.35
+    },
+    "35": {
+      "type": "autobus",
+      "background": "#89CBBE",
+      "text": "#000000",
+      "contrast": 11.35
+    },
+    "36": {
+      "type": "autobus",
+      "background": "#005F61",
+      "text": "#FFFFFF",
+      "contrast": 7.47
+    },
+    "37": {
+      "type": "autobus",
+      "background": "#005F61",
+      "text": "#FFFFFF",
+      "contrast": 7.47
+    },
+    "38": {
+      "type": "autobus",
+      "background": "#005F61",
+      "text": "#FFFFFF",
+      "contrast": 7.47
+    },
+    "39": {
+      "type": "autobus",
+      "background": "#00B0A4",
+      "text": "#000000",
+      "contrast": 7.75
+    },
+    "40": {
+      "type": "autobus",
+      "background": "#89CBBE",
+      "text": "#000000",
+      "contrast": 11.35
+    },
+    "41": {
+      "type": "autobus",
+      "background": "#00B0A4",
+      "text": "#000000",
+      "contrast": 7.75
+    },
+    "42": {
+      "type": "autobus",
+      "background": "#00B0A4",
+      "text": "#000000",
+      "contrast": 7.75
+    },
+    "43": {
+      "type": "autobus",
+      "background": "#89CBBE",
+      "text": "#000000",
+      "contrast": 11.35
+    },
+    "44": {
+      "type": "autobus",
+      "background": "#00B0A4",
+      "text": "#000000",
+      "contrast": 7.75
+    },
+    "45": {
+      "type": "autobus",
+      "background": "#89CBBE",
+      "text": "#000000",
+      "contrast": 11.35
+    },
+    "46": {
+      "type": "autobus",
+      "background": "#00B0A4",
+      "text": "#000000",
+      "contrast": 7.75
+    },
+    "47": {
+      "type": "autobus",
+      "background": "#00B0A4",
+      "text": "#000000",
+      "contrast": 7.75
+    },
+    "48": {
+      "type": "autobus",
+      "background": "#89CBBE",
+      "text": "#000000",
+      "contrast": 11.35
+    },
+    "50": {
+      "type": "autobus",
+      "background": "#00B0A4",
+      "text": "#000000",
+      "contrast": 7.75
+    },
+    "51": {
+      "type": "autobus",
+      "background": "#00B0A4",
+      "text": "#000000",
+      "contrast": 7.75
+    },
+    "52": {
+      "type": "autobus",
+      "background": "#89CBBE",
+      "text": "#000000",
+      "contrast": 11.35
+    },
+    "53": {
+      "type": "autobus",
+      "background": "#89CBBE",
+      "text": "#000000",
+      "contrast": 11.35
+    },
+    "54": {
+      "type": "autobus",
+      "background": "#89CBBE",
+      "text": "#000000",
+      "contrast": 11.35
+    },
+    "55": {
+      "type": "autobus",
+      "background": "#005F61",
+      "text": "#FFFFFF",
+      "contrast": 7.47
+    },
+    "57": {
+      "type": "autobus",
+      "background": "#89CBBE",
+      "text": "#000000",
+      "contrast": 11.35
+    },
+    "58": {
+      "type": "autobus",
+      "background": "#00B0A4",
+      "text": "#000000",
+      "contrast": 7.75
+    },
+    "59": {
+      "type": "autobus",
+      "background": "#005F61",
+      "text": "#FFFFFF",
+      "contrast": 7.47
+    },
+    "60": {
+      "type": "autobus",
+      "background": "#EC619F",
+      "text": "#000000",
+      "contrast": 6.78
+    },
+    "61": {
+      "type": "autobus",
+      "background": "#F5B5D2",
+      "text": "#000000",
+      "contrast": 12.42
+    },
+    "62": {
+      "type": "autobus",
+      "background": "#EC619F",
+      "text": "#000000",
+      "contrast": 6.78
+    },
+    "64": {
+      "type": "autobus",
+      "background": "#EC619F",
+      "text": "#000000",
+      "contrast": 6.78
+    },
+    "66": {
+      "type": "autobus",
+      "background": "#F5B5D2",
+      "text": "#000000",
+      "contrast": 12.42
+    },
+    "67": {
+      "type": "autobus",
+      "background": "#F5B5D2",
+      "text": "#000000",
+      "contrast": 12.42
+    },
+    "68": {
+      "type": "autobus",
+      "background": "#EC619F",
+      "text": "#000000",
+      "contrast": 6.78
+    },
+    "69": {
+      "type": "autobus",
+      "background": "#F5B5D2",
+      "text": "#000000",
+      "contrast": 12.42
+    },
+    "70": {
+      "type": "autobus",
+      "background": "#00B0A4",
+      "text": "#000000",
+      "contrast": 7.75
+    },
+    "71": {
+      "type": "autobus",
+      "background": "#005F61",
+      "text": "#FFFFFF",
+      "contrast": 7.47
+    },
+    "72": {
+      "type": "autobus",
+      "background": "#89CBBE",
+      "text": "#000000",
+      "contrast": 11.35
+    },
+    "73": {
+      "type": "autobus",
+      "background": "#005F61",
+      "text": "#FFFFFF",
+      "contrast": 7.47
+    },
+    "74": {
+      "type": "autobus",
+      "background": "#89CBBE",
+      "text": "#000000",
+      "contrast": 11.35
+    },
+    "75": {
+      "type": "autobus",
+      "background": "#005F61",
+      "text": "#FFFFFF",
+      "contrast": 7.47
+    },
+    "76": {
+      "type": "autobus",
+      "background": "#005F61",
+      "text": "#FFFFFF",
+      "contrast": 7.47
+    },
+    "78": {
+      "type": "autobus",
+      "background": "#005F61",
+      "text": "#FFFFFF",
+      "contrast": 7.47
+    },
+    "80": {
+      "type": "autobus",
+      "background": "#F5B5D2",
+      "text": "#000000",
+      "contrast": 12.42
+    },
+    "82": {
+      "type": "autobus",
+      "background": "#EC619F",
+      "text": "#000000",
+      "contrast": 6.78
+    },
+    "83": {
+      "type": "autobus",
+      "background": "#EC619F",
+      "text": "#000000",
+      "contrast": 6.78
+    },
+    "84": {
+      "type": "autobus",
+      "background": "#F5B5D2",
+      "text": "#000000",
+      "contrast": 12.42
+    },
+    "91": {
+      "type": "autobus",
+      "background": "#005F61",
+      "text": "#FFFFFF",
+      "contrast": 7.47
+    },
+    "92": {
+      "type": "autobus",
+      "background": "#89CBBE",
+      "text": "#000000",
+      "contrast": 11.35
+    },
+    "130": {
+      "type": "express",
+      "background": "#000000",
+      "text": "#FFFFFF",
+      "contrast": 21.0
+    },
+    "135": {
+      "type": "express",
+      "background": "#000000",
+      "text": "#FFFFFF",
+      "contrast": 21.0
+    },
+    "271": {
+      "type": "autobus",
+      "background": "#FFDC00",
+      "text": "#000000",
+      "contrast": 15.49
+    },
+    "272": {
+      "type": "autobus",
+      "background": "#00B0A4",
+      "text": "#000000",
+      "contrast": 7.75
+    },
+    "274": {
+      "type": "autobus",
+      "background": "#EC619F",
+      "text": "#000000",
+      "contrast": 6.78
+    },
+    "A": {
+      "type": "autobus",
+      "background": "#FF7E00",
+      "text": "#000000",
+      "contrast": 8.24
+    },
+    "E": {
+      "type": "autobus",
+      "background": "#FF7E00",
+      "text": "#000000",
+      "contrast": 8.24
+    },
+    "E+": {
+      "type": "express",
+      "background": "#000000",
+      "text": "#FFFFFF",
+      "contrast": 21.0
+    },
+    "G": {
+      "type": "autobus",
+      "background": "#FF9BAA",
+      "text": "#000000",
+      "contrast": 10.52
+    },
+    "G+": {
+      "type": "express",
+      "background": "#000000",
+      "text": "#FFFFFF",
+      "contrast": 21.0
+    },
+    "L": {
+      "type": "autobus",
+      "background": "#FF7E00",
+      "text": "#000000",
+      "contrast": 8.24
+    },
+    "M": {
+      "type": "autobus",
+      "background": "#00A828",
+      "text": "#000000",
+      "contrast": 6.63
+    },
+    "N": {
+      "type": "autobus",
+      "background": "#008CBE",
+      "text": "#000000",
+      "contrast": 5.49
+    },
+    "C1": {
+      "type": "scolaires",
+      "background": "#000000",
+      "text": "#FFFFFF",
+      "contrast": 21.0
+    },
+    "C3": {
+      "type": "scolaires",
+      "background": "#000000",
+      "text": "#FFFFFF",
+      "contrast": 21.0
+    },
+    "C4": {
+      "type": "scolaires",
+      "background": "#000000",
+      "text": "#FFFFFF",
+      "contrast": 21.0
+    },
+    "C5": {
+      "type": "scolaires",
+      "background": "#000000",
+      "text": "#FFFFFF",
+      "contrast": 21.0
+    },
+    "C6": {
+      "type": "scolaires",
+      "background": "#000000",
+      "text": "#FFFFFF",
+      "contrast": 21.0
+    },
+    "C7": {
+      "type": "scolaires",
+      "background": "#000000",
+      "text": "#FFFFFF",
+      "contrast": 21.0
+    },
+    "C8": {
+      "type": "scolaires",
+      "background": "#000000",
+      "text": "#FFFFFF",
+      "contrast": 21.0
+    },
+    "C9": {
+      "type": "scolaires",
+      "background": "#000000",
+      "text": "#FFFFFF",
+      "contrast": 21.0
+    }
+  }
+}

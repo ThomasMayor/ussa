@@ -1,0 +1,298 @@
+{
+  "stops": [
+    {
+      "id": "ch:1:sloid:87057",
+      "name": "Genève, gare Cornavin",
+      "latitude": 46.20973474672,
+      "longitude": 6.14243773412,
+      "modes": [
+        "Bus",
+        "Tram"
+      ],
+      "platforms": [
+        {
+          "designation": "A",
+          "latitude": 46.20965207325,
+          "longitude": 6.14232956985
+        },
+        {
+          "designation": "B",
+          "latitude": 46.21009771194,
+          "longitude": 6.14283748425
+        },
+        {
+          "designation": "C",
+          "latitude": 46.21046208363,
+          "longitude": 6.14324545767
+        },
+        {
+          "designation": "D",
+          "latitude": 46.20989270032,
+          "longitude": 6.14295138591
+        },
+        {
+          "designation": "E",
+          "latitude": 46.21039657057,
+          "longitude": 6.14362826777
+        },
+        {
+          "designation": "F",
+          "latitude": 46.20940011695,
+          "longitude": 6.14230111762
+        },
+        {
+          "designation": "G",
+          "latitude": 46.20932840096,
+          "longitude": 6.14226198993
+        },
+        {
+          "designation": "G",
+          "latitude": 46.20935797197,
+          "longitude": 6.14224179758
+        },
+        {
+          "designation": "H",
+          "latitude": 46.2099173276,
+          "longitude": 6.14145779359
+        },
+        {
+          "designation": "I",
+          "latitude": 46.2095800365,
+          "longitude": 6.14184337585
+        },
+        {
+          "designation": "J",
+          "latitude": 46.21051598307,
+          "longitude": 6.14154115392
+        },
+        {
+          "designation": "K",
+          "latitude": 46.20888539857,
+          "longitude": 6.14020979438
+        },
+        {
+          "designation": "L",
+          "latitude": 46.20891111307,
+          "longitude": 6.13979667563
+        },
+        {
+          "designation": "P",
+          "latitude": 46.20933193917,
+          "longitude": 6.14225672203
+        }
+      ]
+    },
+    {
+      "id": "ch:1:sloid:1008",
+      "name": "Genève",
+      "latitude": 46.21021289876,
+      "longitude": 6.14245159514,
+      "modes": [
+        "Train"
+      ],
+      "platforms": [
+        {
+          "designation": "1",
+          "latitude": 46.21050060925,
+          "longitude": 6.1426625661
+        },
+        {
+          "designation": "2",
+          "latitude": 46.21047752481,
+          "longitude": 6.14251192596
+        },
+        {
+          "designation": "3",
+          "latitude": 46.21052263719,
+          "longitude": 6.14242159936
+        },
+        {
+          "designation": "4",
+          "latitude": 46.21056229112,
+          "longitude": 6.14234185249
+        },
+        {
+          "designation": "5",
+          "latitude": 46.20935840267,
+          "longitude": 6.14089917475
+        },
+        {
+          "designation": "5",
+          "latitude": 46.21065787072,
+          "longitude": 6.14215072104
+        },
+        {
+          "designation": "6",
+          "latitude": 46.21063114856,
+          "longitude": 6.14199381155
+        },
+        {
+          "designation": "7",
+          "latitude": 46.21072869169,
+          "longitude": 6.14190928068
+        },
+        {
+          "designation": "10",
+          "latitude": 46.2093771862,
+          "longitude": 6.1408644931
+        }
+      ]
+    },
+    {
+      "id": "ch:1:sloid:92801",
+      "name": "Genève, Chantepoulet",
+      "latitude": 46.20815509018,
+      "longitude": 6.14355094749,
+      "modes": [
+        "Bus"
+      ],
+      "platforms": [
+        {
+          "designation": "Q",
+          "latitude": 46.20815175443,
+          "longitude": 6.14362868972
+        }
+      ]
+    },
+    {
+      "id": "ch:1:sloid:92812",
+      "name": "Genève, Coutance",
+      "latitude": 46.20744675316,
+      "longitude": 6.14219421906,
+      "modes": [
+        "Bus",
+        "Tram"
+      ],
+      "platforms": [
+        {
+          "designation": "W",
+          "latitude": 46.20725296565,
+          "longitude": 6.14192241282
+        },
+        {
+          "designation": "X",
+          "latitude": 46.20759875267,
+          "longitude": 6.14236529045
+        },
+        {
+          "designation": "Y",
+          "latitude": 46.20725006241,
+          "longitude": 6.14200931281
+        },
+        {
+          "designation": "Z",
+          "latitude": 46.20761547231,
+          "longitude": 6.14229187785
+        }
+      ]
+    },
+    {
+      "id": "ch:1:sloid:92831",
+      "name": "Genève, Goulart",
+      "latitude": 46.20753720406,
+      "longitude": 6.14145342996,
+      "modes": [
+        "Bus",
+        "Tram"
+      ],
+      "platforms": [
+        {
+          "designation": "S",
+          "latitude": 46.20761599725,
+          "longitude": 6.1415318744
+        }
+      ]
+    },
+    {
+      "id": "ch:1:sloid:92850",
+      "name": "Genève, Lyon",
+      "latitude": 46.20980748642,
+      "longitude": 6.13830511738,
+      "modes": [
+        "Bus",
+        "Tram"
+      ],
+      "platforms": [
+        {
+          "designation": "M",
+          "latitude": 46.2096634702,
+          "longitude": 6.13853129327
+        },
+        {
+          "designation": "N",
+          "latitude": 46.21003294472,
+          "longitude": 6.13784441131
+        }
+      ]
+    },
+    {
+      "id": "ch:1:sloid:92888",
+      "name": "Genève, poste",
+      "latitude": 46.21293278325,
+      "longitude": 6.14123400935,
+      "modes": [
+        "Bus"
+      ],
+      "platforms": [
+        {
+          "designation": "T",
+          "latitude": 46.21338801188,
+          "longitude": 6.14135578495
+        },
+        {
+          "designation": "U",
+          "latitude": 46.21266307929,
+          "longitude": 6.14112101521
+        }
+      ]
+    },
+    {
+      "id": "ch:1:sloid:92777",
+      "name": "Genève, Alpes",
+      "latitude": 46.20902444734,
+      "longitude": 6.14718463208,
+      "modes": [
+        "Bus"
+      ],
+      "platforms": [
+        {
+          "designation": "O",
+          "latitude": 46.20903518542,
+          "longitude": 6.14715059022
+        }
+      ]
+    },
+    {
+      "id": "ch:1:sloid:92841",
+      "name": "Genève, Mercier",
+      "latitude": 46.20686740118,
+      "longitude": 6.13953861584,
+      "modes": [
+        "Bus",
+        "Tram"
+      ],
+      "platforms": [
+        {
+          "designation": "A",
+          "latitude": 46.20725490466,
+          "longitude": 6.139594152
+        },
+        {
+          "designation": "T",
+          "latitude": 46.20680666163,
+          "longitude": 6.13903915424
+        },
+        {
+          "designation": "U",
+          "latitude": 46.20650367402,
+          "longitude": 6.13998071113
+        },
+        {
+          "designation": "V",
+          "latitude": 46.20717406266,
+          "longitude": 6.13949123395
+        }
+      ]
+    }
+  ]
+}

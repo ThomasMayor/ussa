@@ -1,0 +1,197 @@
+.settings-screen {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.settings-body {
+  flex: 1 1 0;
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding-bottom: calc(1em + var(--inset-bottom));
+  scroll-padding-bottom: var(--inset-bottom);
+}
+
+.settings-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25em 0.5em;
+  min-height: 3em;
+  padding: 0.25em 0.5em 0.25em 0.875em;
+  border-bottom: 1px solid var(--rule);
+  background: var(--surface);
+}
+
+.settings-section-title {
+  flex: 1 1 6em;
+  min-width: 0;
+  margin: 0;
+  font-size: 1em;
+  line-height: 1.25;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.settings-hint {
+  margin: 0;
+  padding: 0.625em 0.875em;
+  color: var(--ink2);
+  font-size: 0.9375em;
+  line-height: 1.4;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.mode-choice-row {
+  border-bottom: 1px solid var(--rule);
+}
+
+.mode-choice {
+  width: 100%;
+  min-height: max(48px, 3.5em);
+  display: flex;
+  align-items: center;
+  gap: 0.625em;
+  padding: 0.5em 0.875em;
+  border: 0;
+  background: none;
+  color: var(--ink2);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.mode-choice-shown {
+  color: var(--ink);
+}
+
+.mode-choice[aria-disabled='true'] {
+  cursor: default;
+}
+
+.mode-choice:focus-visible {
+  outline: 0.19em solid var(--focus);
+  outline-offset: -0.19em;
+}
+
+.mode-choice-chip {
+  flex: none;
+  width: 1.5em;
+  height: 1.5em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mode-choice-chip svg {
+  width: 0.9em;
+  height: 0.9em;
+}
+
+.mode-choice-label {
+  flex: 1;
+  min-width: 0;
+  font-size: 1.0625em;
+  line-height: 1.25;
+  font-weight: 500;
+  text-decoration: line-through;
+  overflow-wrap: anywhere;
+}
+
+.mode-choice-shown .mode-choice-label {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.mode-choice-box {
+  flex: none;
+  width: 1.5em;
+  height: 1.5em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 0.13em dashed var(--ink2);
+  border-radius: 0.35em;
+  background: transparent;
+  color: var(--bg);
+}
+
+.mode-choice-shown .mode-choice-box {
+  border: 0.13em solid var(--ink);
+  background: var(--ink);
+}
+
+.mode-choice-box svg {
+  width: 1em;
+  height: 1em;
+}
+
+.hidden-lines {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hidden-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.375em 0.75em;
+  min-height: 3.75em;
+  padding: 0.375em 0.5em 0.375em 0.875em;
+  border-bottom: 1px solid var(--rule);
+}
+
+.hidden-line-badge {
+  --badge-size: 2.875em;
+  flex: none;
+  display: flex;
+}
+
+.hidden-line-label {
+  flex: 1 1 5em;
+  min-width: 0;
+  font-size: 1.0625em;
+  line-height: 1.25;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.settings-row {
+  width: 100%;
+  min-height: max(48px, 3.5em);
+  display: flex;
+  align-items: center;
+  gap: 0.625em;
+  padding: 0.5em 0.875em;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  background: none;
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.settings-row > svg {
+  flex: none;
+  width: 1.25em;
+  height: 1.25em;
+}
+
+.settings-row:focus-visible {
+  outline: 0.19em solid var(--focus);
+  outline-offset: -0.19em;
+}
+
+.settings-row-label {
+  flex: 1;
+  min-width: 0;
+  font-size: 1.0625em;
+  line-height: 1.25;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}

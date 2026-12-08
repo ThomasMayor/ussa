@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OJP xmlns="http://www.vdv.de/ojp" xmlns:siri="http://www.siri.org.uk/siri" version="2.0">
+  <OJPRequest>
+    <siri:ServiceRequest>
+      <siri:ServiceRequestContext><siri:Language>fr</siri:Language></siri:ServiceRequestContext>
+      <siri:RequestTimestamp>2026-11-19T07:15:12.312Z</siri:RequestTimestamp>
+      <siri:RequestorRef>nearby-departures_test</siri:RequestorRef>
+      <OJPStopEventRequest>
+        <siri:RequestTimestamp>2026-11-19T07:15:12.312Z</siri:RequestTimestamp>
+        <siri:MessageIdentifier>fixture-1</siri:MessageIdentifier>
+        <Location>
+          <PlaceRef>
+            <StopPlaceRef>ch:1:sloid:16272</StopPlaceRef>
+            <Name><Text>fixture</Text></Name>
+          </PlaceRef>
+          <DepArrTime>2026-11-19T07:10:12.312Z</DepArrTime>
+        </Location>
+        <Params>
+          <NumberOfResults>250</NumberOfResults>
+          <StopEventType>departure</StopEventType>
+          <IncludePreviousCalls>false</IncludePreviousCalls>
+          <IncludeOnwardCalls>false</IncludeOnwardCalls>
+          <IncludeOperatingDays>false</IncludeOperatingDays>
+          <UseRealtimeData>explanatory</UseRealtimeData>
+          <IncludePlacesContext>true</IncludePlacesContext>
+          <IncludeSituationsContext>true</IncludeSituationsContext>
+        </Params>
+      </OJPStopEventRequest>
+    </siri:ServiceRequest>
+  </OJPRequest>
+</OJP>

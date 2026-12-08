@@ -1,0 +1,118 @@
+@font-face {
+  font-family: 'Nearby Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/nearby-sans-semi-condensed-500.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Nearby Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/nearby-sans-semi-condensed-600.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Nearby Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/nearby-sans-semi-condensed-700.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Nearby Sans Semi Condensed';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('/fonts/nearby-sans-semi-condensed-800.woff2') format('woff2');
+}
+
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#fbf6ec, #05161d);
+  --surface: light-dark(#f2eadb, #0c252e);
+  --band: light-dark(#00586a, #003540);
+  --onband: light-dark(#fefaf1, #f6f1e7);
+  --track: rgba(255, 255, 255, 0.14);
+  --ink: light-dark(#041d2a, #f6f1e7);
+  --ink2: light-dark(#16556a, #88d3db);
+  --rule: light-dark(#e1dacb, #1d3740);
+  --grey: light-dark(#666666, #9c9c9c);
+  --live: light-dark(#006836, #52e492);
+  --warn: light-dark(#b12a13, #ff9670);
+  --hero: light-dark(#bfeff4, #004753);
+  --onhero: light-dark(#003645, #bdf8f8);
+  --gate: light-dark(#f3dab2, #473418);
+  --ongate: light-dark(#593301, #f7dba1);
+  --warnbg: light-dark(#fbe3da, #4a1a0e);
+  --onwarnbg: light-dark(#7a1c0b, #ffc9b5);
+  --btn: light-dark(#00586a, #bdf8f8);
+  --onbtn: light-dark(#fefaf1, #05161d);
+  --mark: light-dark(#00586a, #f3dab2);
+  --bus: light-dark(#0073a1, #80c8ee);
+  --tram: light-dark(#7b4247, #e7acaf);
+  --train: light-dark(#7b5100, #e6bd77);
+  --boat: light-dark(#4d68dc, #c595ff);
+  --cable: light-dark(#4f5687, #99accb);
+  --onmode: light-dark(#ffffff, #05161d);
+  --focus: light-dark(#041d2a, #f7dba1);
+  --font: 'Nearby Sans Semi Condensed', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --reading-width: 32em;
+  --inset-top: env(safe-area-inset-top, 0px);
+  --inset-right: env(safe-area-inset-right, 0px);
+  --inset-bottom: env(safe-area-inset-bottom, 0px);
+  --inset-left: env(safe-area-inset-left, 0px);
+  --map-pane: min(50%, 36em, 100% - 25em - var(--inset-right));
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  overscroll-behavior: none;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  -webkit-tap-highlight-color: transparent;
+}
+
+#root {
+  container: screen / size;
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+[tabindex='-1']:focus {
+  outline: none;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.insets-probe {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 0;
+  height: 0;
+  padding: var(--inset-top) var(--inset-right) var(--inset-bottom) var(--inset-left);
+  visibility: hidden;
+  pointer-events: none;
+}

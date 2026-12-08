@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <title>{{app.name}}</title>
+    <meta name="description" content="{{app.description}}" />
+    <meta name="theme-color" content="#00586a" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#003540" media="(prefers-color-scheme: dark)" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" sizes="180x180" type="image/png" />
+    <link rel="icon" href="/icons/icon-32.png" sizes="32x32" type="image/png" />
+    <link rel="preload" href="/fonts/nearby-sans-semi-condensed-500.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/nearby-sans-semi-condensed-600.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/nearby-sans-semi-condensed-700.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/nearby-sans-semi-condensed-800.woff2" as="font" type="font/woff2" crossorigin />
+    <style>
+      body {
+        background: light-dark(#fbf6ec, #05161d);
+        color: light-dark(#041d2a, #f6f1e7);
+      }
+
+      .start-fallback {
+        --start-fallback-delay: 5s;
+        box-sizing: border-box;
+        width: 100%;
+        max-width: 32em;
+        max-height: 100dvh;
+        margin: 0 auto;
+        overflow-y: auto;
+        padding: max(1em, env(safe-area-inset-top)) max(1em, env(safe-area-inset-right))
+          max(1em, env(safe-area-inset-bottom)) max(1em, env(safe-area-inset-left));
+        font:
+          500 1rem/1.4 system-ui,
+          sans-serif;
+        overflow-wrap: anywhere;
+        visibility: hidden;
+        animation: start-fallback-shown 0s var(--start-fallback-delay) forwards;
+      }
+
+      .start-fallback > h1 {
+        margin: 0;
+        font-size: 1.25em;
+      }
+
+      .start-fallback > a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 48px;
+        padding: 0.4em 1em;
+        border: 2px solid;
+        border-radius: 0.7em;
+        color: inherit;
+        font-weight: 700;
+        text-decoration: none;
+      }
+
+      @keyframes start-fallback-shown {
+        to {
+          visibility: visible;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <main class="start-fallback">
+        <h1>{{state.internalError.start.title}}</h1>
+        <p>{{state.internalError.start.text}}</p>
+        <a href="/">{{state.action.reload}}</a>
+        <p>{{state.internalError.start.reopen}}</p>
+      </main>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

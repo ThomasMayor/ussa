@@ -1,0 +1,403 @@
+.state-message {
+  --state-message-side: 0.875em;
+  --state-message-end: calc(1em + var(--inset-bottom));
+  flex: 1 1 0;
+  min-height: 0;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75em;
+  padding: 1em var(--state-message-side) var(--state-message-end);
+  scroll-padding-bottom: var(--inset-bottom);
+}
+
+.state-card {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75em;
+  padding: 1em;
+  border-radius: 1em;
+}
+
+.state-tone-brand {
+  background: var(--band);
+  color: var(--onband);
+}
+
+.state-tone-quiet {
+  background: var(--hero);
+  color: var(--onhero);
+}
+
+.state-tone-sand {
+  background: var(--gate);
+  color: var(--ongate);
+}
+
+.state-tone-warn {
+  background: var(--warnbg);
+  color: var(--onwarnbg);
+}
+
+.state-head {
+  display: flex;
+  align-items: center;
+  gap: 0.75em;
+}
+
+.state-icon-disc {
+  flex: none;
+  width: 3em;
+  height: 3em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.state-icon {
+  width: 1.6em;
+  height: 1.6em;
+}
+
+.state-title {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  font-size: 1.25em;
+  line-height: 1.2;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.state-text {
+  margin: 0;
+  font-size: 1em;
+  line-height: 1.4;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.state-more {
+  margin: 0;
+  font-size: 0.875em;
+  line-height: 1.4;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.loading-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+}
+
+.loading-step {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375em;
+  padding: 0.3em 0.75em 0.3em 0.5em;
+  border: 0.13em dashed currentColor;
+  border-radius: 1em;
+}
+
+.loading-step-done {
+  border-style: solid;
+  border-color: transparent;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.loading-step-current {
+  border-style: solid;
+  border-color: var(--ink);
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.loading-step-icon {
+  flex: none;
+  width: 1em;
+  height: 1em;
+  stroke-width: 3;
+}
+
+.loading-step-label {
+  font-size: 0.875em;
+  line-height: 1.2;
+  font-weight: 600;
+}
+
+.loading-step-current .loading-step-label {
+  font-weight: 800;
+}
+
+.radius-rings {
+  position: relative;
+  height: 6em;
+  overflow: hidden;
+  container-type: inline-size;
+  border-radius: 0.75em;
+  background: var(--bg);
+}
+
+.radius-rings-after-actions {
+  display: none;
+  flex: none;
+  height: 3.5em;
+  background: var(--surface);
+}
+
+.internal-error-drawing {
+  height: 6em;
+  display: flex;
+  justify-content: center;
+  border-radius: 0.75em;
+  background: var(--bg);
+}
+
+.internal-error-drawing > svg {
+  height: 100%;
+  max-width: 100%;
+}
+
+.internal-error-drawing-after-actions {
+  display: none;
+  flex: none;
+  height: 3.5em;
+  background: var(--surface);
+}
+
+.radius-ring {
+  --ring-radius: calc(var(--ring-share) * 90cqw);
+  --ring-line: radial-gradient(
+    circle at 6% 50%,
+    transparent calc(var(--ring-radius) - 0.1em),
+    var(--ink2) calc(var(--ring-radius) - 0.1em) var(--ring-radius),
+    transparent var(--ring-radius)
+  );
+
+  position: absolute;
+  inset: 0;
+  background: var(--ring-line);
+}
+
+.radius-ring-beyond {
+  mask: repeating-conic-gradient(from 0deg at 6% 50%, black 0deg 2deg, transparent 2deg 4deg);
+}
+
+.radius-ring-current {
+  background:
+    var(--ring-line), radial-gradient(circle at 6% 50%, var(--gate) var(--ring-radius), transparent var(--ring-radius));
+}
+
+.radius-ring-label {
+  position: absolute;
+  z-index: 5;
+  left: calc(6% + var(--ring-share) * 90%);
+  top: 50%;
+  transform: translate(-100%, -50%);
+  margin-left: -0.3em;
+  padding: 0 0.3em;
+  border-radius: 0.4em;
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 0.72em;
+  line-height: 1.6;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.radius-rings-centre {
+  position: absolute;
+  left: 6%;
+  top: 50%;
+  z-index: 6;
+  width: 0.5em;
+  height: 0.5em;
+  margin: -0.25em 0 0 -0.25em;
+  border-radius: 50%;
+  background: var(--ink);
+}
+
+.state-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75em;
+}
+
+.state-action {
+  flex: none;
+  min-height: max(48px, 2.83em);
+  padding: 0.4em 1em;
+  border: 0.13em solid var(--ink2);
+  border-radius: 0.7em;
+  background: transparent;
+  color: var(--ink);
+  font: 700 1.0625em/1.2 var(--font);
+  overflow-wrap: anywhere;
+  cursor: pointer;
+}
+
+.state-action-primary {
+  border-color: transparent;
+  background: var(--btn);
+  color: var(--onbtn);
+}
+
+.state-action:focus-visible {
+  outline: 0.19em solid var(--focus);
+  outline-offset: 0.12em;
+}
+
+.loading-placeholders {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625em;
+  margin-top: 0.25em;
+}
+
+.loading-placeholder {
+  display: flex;
+  align-items: center;
+  gap: 0.625em;
+  animation: loading-shimmer 1.4s ease-in-out infinite;
+}
+
+.loading-placeholder:nth-child(2) {
+  animation-delay: 0.15s;
+}
+
+.loading-placeholder:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.loading-placeholder:nth-child(4) {
+  animation-delay: 0.45s;
+}
+
+.loading-placeholder-badge {
+  flex: none;
+  width: 2.875em;
+  height: 2.875em;
+  border-radius: 0.56em;
+  background: var(--surface);
+}
+
+.loading-placeholder:nth-child(even) .loading-placeholder-badge {
+  border-radius: 50%;
+}
+
+.loading-placeholder-text {
+  flex: 1;
+  height: 2.2em;
+  border-radius: 0.5em;
+  background: var(--surface);
+}
+
+.loading-placeholder-time {
+  flex: none;
+  width: 5.5em;
+  height: 2.2em;
+  border-radius: 0.5em;
+  background: var(--hero);
+}
+
+@keyframes loading-shimmer {
+  0% {
+    opacity: 0.45;
+  }
+
+  50% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0.45;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .loading-placeholder {
+    animation: none;
+  }
+}
+
+@container screen (width < 20em) or (height < 16em) {
+  .state-message,
+  .state-actions {
+    gap: 0.375em;
+  }
+
+  .state-message {
+    --state-message-side: 0.5em;
+    --state-message-end: calc(0.375em + var(--inset-bottom));
+    padding: 0.375em var(--state-message-side) var(--state-message-end);
+  }
+
+  .state-card {
+    gap: 0.375em;
+    padding: 0.5em 0.625em;
+    border-radius: 0.625em;
+  }
+
+  .state-icon-disc,
+  .radius-rings-in-card,
+  .internal-error-drawing-in-card {
+    display: none;
+  }
+
+  .radius-rings-after-actions {
+    display: block;
+  }
+
+  .internal-error-drawing-after-actions {
+    display: flex;
+  }
+
+  .state-title {
+    font-size: 1em;
+  }
+
+  .state-text {
+    font-size: 0.875em;
+    line-height: 1.3;
+  }
+}
+
+.message-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.375em 0.5em;
+  min-height: 3em;
+  padding: 0.4em 0.5em 0.4em 0.875em;
+  border-bottom: 1px solid var(--rule);
+  background: var(--warnbg);
+  color: var(--onwarnbg);
+}
+
+.message-strip svg {
+  flex: none;
+  width: 1.25em;
+  height: 1.25em;
+}
+
+.message-strip-text {
+  flex: 1 1 8em;
+  min-width: 0;
+  font-size: 0.875em;
+  line-height: 1.3;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.message-strip-quiet {
+  background: var(--surface);
+  color: var(--ink);
+}

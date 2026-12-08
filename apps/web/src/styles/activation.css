@@ -1,0 +1,194 @@
+.activation-form {
+  flex: none;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.5em;
+}
+
+.activation-label {
+  font-size: 1em;
+  line-height: 1.3;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.activation-field {
+  width: 100%;
+  min-height: max(48px, 3em);
+  padding: 0.4em 0.75em;
+  border: 0.13em solid var(--ink2);
+  border-radius: 0.7em;
+  background: var(--bg);
+  color: var(--ink);
+  font: 600 1em/1.3 var(--font);
+}
+
+.activation-field:focus-visible {
+  outline: 0.19em solid var(--focus);
+  outline-offset: 0.12em;
+}
+
+.activation-note {
+  flex: none;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5em;
+  margin: 0;
+  padding: 0.6em 0.75em;
+  border-radius: 0.7em;
+  font-size: 0.9375em;
+  line-height: 1.35;
+  font-weight: 600;
+}
+
+.activation-note > svg {
+  flex: none;
+  width: 1.25em;
+  height: 1.25em;
+  margin-top: 0.05em;
+}
+
+.activation-note-text {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.activation-ring {
+  flex: none;
+  width: 1.25em;
+  height: 1.25em;
+  box-sizing: border-box;
+  border: 0.19em solid color-mix(in srgb, currentColor 30%, transparent);
+  border-top-color: currentColor;
+  border-radius: 50%;
+  animation: update-message-turn 0.9s linear infinite;
+}
+
+.activation-hint {
+  margin: 0;
+  color: var(--ink2);
+  font-size: 0.875em;
+  line-height: 1.4;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.activation-help-toggle {
+  min-height: max(48px, 3em);
+  display: flex;
+  align-items: center;
+  gap: 0.35em;
+  padding: 0 0.25em;
+  border: 0;
+  border-radius: 0.5em;
+  background: none;
+  color: var(--ink2);
+  font: 700 0.9375em/1.25 var(--font);
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  cursor: pointer;
+}
+
+.activation-help-toggle > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.activation-help-toggle > svg {
+  flex: none;
+  width: 1.1em;
+  height: 1.1em;
+}
+
+.activation-help-toggle:focus-visible {
+  outline: 0.19em solid var(--focus);
+  outline-offset: 0.06em;
+}
+
+.activation-help-steps {
+  margin: 0;
+  padding: 0 0 0 1.3em;
+  font-size: 0.9375em;
+  line-height: 1.45;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.activation-installed {
+  flex: none;
+  margin: 0;
+  padding: 0.6em 0.75em;
+  border-radius: 0.7em;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 0.875em;
+  line-height: 1.4;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.activation-signature {
+  flex: none;
+  margin: 0;
+  color: var(--ink2);
+  font-size: 1.125em;
+  line-height: 1.3;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.opened-link-band {
+  min-height: max(48px, 3em);
+  padding: 0.3em 0.25em 0.3em 0.875em;
+}
+
+.opened-link-band > svg {
+  flex: none;
+  width: 1.25em;
+  height: 1.25em;
+}
+
+.opened-link-text {
+  flex: 1;
+  min-width: 0;
+  font-size: 0.875em;
+  line-height: 1.3;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.opened-link-close {
+  width: max(48px, 3em);
+  height: max(48px, 3em);
+  border-radius: 0.75em;
+  color: inherit;
+}
+
+.opened-link-close:focus-visible {
+  outline: 0.19em solid currentColor;
+  outline-offset: -0.25em;
+}
+
+@container screen (width >= 28em) {
+  .activation-form {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .activation-form > :not(.activation-field, .activation-confirm) {
+    grid-column: 1 / -1;
+  }
+}
+
+@container screen (width < 20em) or (height < 16em) {
+  .activation-form {
+    gap: 0.375em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .activation-ring {
+    animation: none;
+  }
+}
